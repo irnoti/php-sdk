@@ -1,0 +1,2624 @@
+[
+ {
+  "prop": "sms",
+  "name": "sos",
+  "method": "POST",
+  "path": "/sms/sos",
+  "pathParams": []
+ },
+ {
+  "prop": "sms",
+  "name": "send",
+  "method": "POST",
+  "path": "/sms/send",
+  "pathParams": []
+ },
+ {
+  "prop": "sms",
+  "name": "quote",
+  "method": "POST",
+  "path": "/sms/quote",
+  "pathParams": []
+ },
+ {
+  "prop": "sms",
+  "name": "pattern",
+  "method": "POST",
+  "path": "/sms/pattern",
+  "pathParams": []
+ },
+ {
+  "prop": "sms",
+  "name": "listMessages",
+  "method": "GET",
+  "path": "/sms/messages",
+  "pathParams": []
+ },
+ {
+  "prop": "sms",
+  "name": "getMessage",
+  "method": "GET",
+  "path": "/sms/messages/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "sms",
+  "name": "listLines",
+  "method": "GET",
+  "path": "/sms/lines",
+  "pathParams": []
+ },
+ {
+  "prop": "sms",
+  "name": "scheduled",
+  "method": "GET",
+  "path": "/sms/scheduled",
+  "pathParams": []
+ },
+ {
+  "prop": "sms",
+  "name": "cancelBatch",
+  "method": "POST",
+  "path": "/sms/batches/{id}/cancel",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "sms",
+  "name": "batchPause",
+  "method": "POST",
+  "path": "/sms/batches/{id}/pause",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "sms",
+  "name": "batchResume",
+  "method": "POST",
+  "path": "/sms/batches/{id}/resume",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "sms",
+  "name": "check",
+  "method": "POST",
+  "path": "/sms/messages/{id}/check",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "phonebook",
+  "name": "listGroups",
+  "method": "GET",
+  "path": "/phonebook/groups",
+  "pathParams": []
+ },
+ {
+  "prop": "phonebook",
+  "name": "createGroup",
+  "method": "POST",
+  "path": "/phonebook/groups",
+  "pathParams": []
+ },
+ {
+  "prop": "phonebook",
+  "name": "addContacts",
+  "method": "POST",
+  "path": "/phonebook/groups/{id}/contacts",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "phonebook",
+  "name": "getGroup",
+  "method": "GET",
+  "path": "/phonebook/groups/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "phonebook",
+  "name": "updateGroup",
+  "method": "PATCH",
+  "path": "/phonebook/groups/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "phonebook",
+  "name": "deleteGroup",
+  "method": "DELETE",
+  "path": "/phonebook/groups/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "phonebook",
+  "name": "listGroupContacts",
+  "method": "GET",
+  "path": "/phonebook/groups/{id}/contacts",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "phonebook",
+  "name": "importContacts",
+  "method": "POST",
+  "path": "/phonebook/groups/{id}/import",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "phonebook",
+  "name": "addGroupMembers",
+  "method": "POST",
+  "path": "/phonebook/groups/{id}/members",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "phonebook",
+  "name": "removeGroupMember",
+  "method": "DELETE",
+  "path": "/phonebook/groups/{id}/contacts/{contactId}",
+  "pathParams": [
+   "id",
+   "contactId"
+  ]
+ },
+ {
+  "prop": "phonebook",
+  "name": "removeGroupMembers",
+  "method": "POST",
+  "path": "/phonebook/groups/{id}/members/remove",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "phonebook",
+  "name": "listContacts",
+  "method": "GET",
+  "path": "/phonebook/contacts",
+  "pathParams": []
+ },
+ {
+  "prop": "phonebook",
+  "name": "createContact",
+  "method": "POST",
+  "path": "/phonebook/contacts",
+  "pathParams": []
+ },
+ {
+  "prop": "phonebook",
+  "name": "deleteContacts",
+  "method": "POST",
+  "path": "/phonebook/contacts/delete",
+  "pathParams": []
+ },
+ {
+  "prop": "phonebook",
+  "name": "updateContact",
+  "method": "PATCH",
+  "path": "/phonebook/contacts/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "phonebook",
+  "name": "deleteContact",
+  "method": "DELETE",
+  "path": "/phonebook/contacts/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "broker",
+  "name": "list",
+  "method": "GET",
+  "path": "/broker/bots",
+  "pathParams": []
+ },
+ {
+  "prop": "broker",
+  "name": "get",
+  "method": "GET",
+  "path": "/broker/bots/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "broker",
+  "name": "create",
+  "method": "POST",
+  "path": "/broker/bots",
+  "pathParams": []
+ },
+ {
+  "prop": "broker",
+  "name": "rename",
+  "method": "PATCH",
+  "path": "/broker/bots/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "broker",
+  "name": "replaceToken",
+  "method": "PUT",
+  "path": "/broker/bots/{id}/token",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "broker",
+  "name": "rotate",
+  "method": "POST",
+  "path": "/broker/bots/{id}/rotate",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "broker",
+  "name": "delete",
+  "method": "DELETE",
+  "path": "/broker/bots/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "broker",
+  "name": "request",
+  "method": "POST",
+  "path": "/broker/bots/{id}/request",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "broker",
+  "name": "getUpdates",
+  "method": "POST",
+  "path": "/broker/bots/{id}/updates",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "broker",
+  "name": "getWebhook",
+  "method": "GET",
+  "path": "/broker/bots/{id}/webhook",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "broker",
+  "name": "setWebhook",
+  "method": "PUT",
+  "path": "/broker/bots/{id}/webhook",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "broker",
+  "name": "deleteWebhook",
+  "method": "DELETE",
+  "path": "/broker/bots/{id}/webhook",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "broker",
+  "name": "move",
+  "method": "POST",
+  "path": "/broker/bots/{id}/move",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "wallet",
+  "name": "get",
+  "method": "GET",
+  "path": "/wallet",
+  "pathParams": []
+ },
+ {
+  "prop": "wallet",
+  "name": "transactions",
+  "method": "GET",
+  "path": "/wallet/transactions",
+  "pathParams": []
+ },
+ {
+  "prop": "email",
+  "name": "send",
+  "method": "POST",
+  "path": "/email/send",
+  "pathParams": []
+ },
+ {
+  "prop": "email",
+  "name": "getStatus",
+  "method": "GET",
+  "path": "/email/outbound/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "email",
+  "name": "listOutbound",
+  "method": "GET",
+  "path": "/email/outbound",
+  "pathParams": []
+ },
+ {
+  "prop": "email",
+  "name": "cancel",
+  "method": "POST",
+  "path": "/email/outbound/{id}/cancel",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "email",
+  "name": "otp",
+  "method": "GET",
+  "path": "/email/otp",
+  "pathParams": []
+ },
+ {
+  "prop": "email",
+  "name": "otpWait",
+  "method": "GET",
+  "path": "/email/otp/wait",
+  "pathParams": []
+ },
+ {
+  "prop": "email",
+  "name": "listMessages",
+  "method": "GET",
+  "path": "/email/messages",
+  "pathParams": []
+ },
+ {
+  "prop": "email",
+  "name": "getMessage",
+  "method": "GET",
+  "path": "/email/messages/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "email",
+  "name": "messageActions",
+  "method": "POST",
+  "path": "/email/messages/actions",
+  "pathParams": []
+ },
+ {
+  "prop": "email",
+  "name": "listDomains",
+  "method": "GET",
+  "path": "/email/domains",
+  "pathParams": []
+ },
+ {
+  "prop": "email",
+  "name": "addDomain",
+  "method": "POST",
+  "path": "/email/domains",
+  "pathParams": []
+ },
+ {
+  "prop": "email",
+  "name": "checkDomain",
+  "method": "POST",
+  "path": "/email/domains/{id}/check",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "email",
+  "name": "createMailbox",
+  "method": "POST",
+  "path": "/email/mailboxes",
+  "pathParams": []
+ },
+ {
+  "prop": "email",
+  "name": "putTemplate",
+  "method": "PUT",
+  "path": "/email/templates",
+  "pathParams": []
+ },
+ {
+  "prop": "email",
+  "name": "addSuppression",
+  "method": "POST",
+  "path": "/email/suppressions",
+  "pathParams": []
+ },
+ {
+  "prop": "email",
+  "name": "me",
+  "method": "GET",
+  "path": "/email/me",
+  "pathParams": []
+ },
+ {
+  "prop": "email",
+  "name": "info",
+  "method": "GET",
+  "path": "/email/info",
+  "pathParams": []
+ },
+ {
+  "prop": "email",
+  "name": "report",
+  "method": "GET",
+  "path": "/email/report",
+  "pathParams": []
+ },
+ {
+  "prop": "email",
+  "name": "outboundCsv",
+  "method": "GET",
+  "path": "/email/outbound.csv",
+  "pathParams": []
+ },
+ {
+  "prop": "email",
+  "name": "counts",
+  "method": "GET",
+  "path": "/email/counts",
+  "pathParams": []
+ },
+ {
+  "prop": "email",
+  "name": "thread",
+  "method": "GET",
+  "path": "/email/threads/{threadId}",
+  "pathParams": [
+   "threadId"
+  ]
+ },
+ {
+  "prop": "email",
+  "name": "check",
+  "method": "POST",
+  "path": "/email/check",
+  "pathParams": []
+ },
+ {
+  "prop": "email",
+  "name": "checkSender",
+  "method": "POST",
+  "path": "/email/messages/{id}/check-sender",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "email",
+  "name": "saveDraft",
+  "method": "POST",
+  "path": "/email/drafts",
+  "pathParams": []
+ },
+ {
+  "prop": "email",
+  "name": "emptyFolder",
+  "method": "POST",
+  "path": "/email/messages/empty",
+  "pathParams": []
+ },
+ {
+  "prop": "email",
+  "name": "sync",
+  "method": "POST",
+  "path": "/email/sync",
+  "pathParams": []
+ },
+ {
+  "prop": "email",
+  "name": "listMailboxes",
+  "method": "GET",
+  "path": "/email/mailboxes",
+  "pathParams": []
+ },
+ {
+  "prop": "email",
+  "name": "mailboxSettings",
+  "method": "GET",
+  "path": "/email/mailboxes/{id}/settings",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "email",
+  "name": "updateMailbox",
+  "method": "PATCH",
+  "path": "/email/mailboxes/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "email",
+  "name": "resetMailboxPassword",
+  "method": "POST",
+  "path": "/email/mailboxes/{id}/password",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "email",
+  "name": "deleteMailbox",
+  "method": "DELETE",
+  "path": "/email/mailboxes/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "email",
+  "name": "getDomain",
+  "method": "GET",
+  "path": "/email/domains/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "email",
+  "name": "setCatchAll",
+  "method": "PUT",
+  "path": "/email/domains/{id}/catch-all",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "email",
+  "name": "deleteDomain",
+  "method": "DELETE",
+  "path": "/email/domains/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "email",
+  "name": "listAliases",
+  "method": "GET",
+  "path": "/email/domains/{id}/aliases",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "email",
+  "name": "addAlias",
+  "method": "POST",
+  "path": "/email/domains/{id}/aliases",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "email",
+  "name": "updateAlias",
+  "method": "PATCH",
+  "path": "/email/aliases/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "email",
+  "name": "deleteAlias",
+  "method": "DELETE",
+  "path": "/email/aliases/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "email",
+  "name": "listContacts",
+  "method": "GET",
+  "path": "/email/contacts",
+  "pathParams": []
+ },
+ {
+  "prop": "email",
+  "name": "addContact",
+  "method": "POST",
+  "path": "/email/contacts",
+  "pathParams": []
+ },
+ {
+  "prop": "email",
+  "name": "updateContact",
+  "method": "PATCH",
+  "path": "/email/contacts/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "email",
+  "name": "deleteContact",
+  "method": "DELETE",
+  "path": "/email/contacts/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "email",
+  "name": "contactsCsv",
+  "method": "GET",
+  "path": "/email/contacts.csv",
+  "pathParams": []
+ },
+ {
+  "prop": "email",
+  "name": "importContactsCsv",
+  "method": "POST",
+  "path": "/email/contacts/import/csv",
+  "pathParams": []
+ },
+ {
+  "prop": "email",
+  "name": "importContactsVcard",
+  "method": "POST",
+  "path": "/email/contacts/import/vcard",
+  "pathParams": []
+ },
+ {
+  "prop": "email",
+  "name": "listLabels",
+  "method": "GET",
+  "path": "/email/labels",
+  "pathParams": []
+ },
+ {
+  "prop": "email",
+  "name": "addLabel",
+  "method": "POST",
+  "path": "/email/labels",
+  "pathParams": []
+ },
+ {
+  "prop": "email",
+  "name": "updateLabel",
+  "method": "PATCH",
+  "path": "/email/labels/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "email",
+  "name": "deleteLabel",
+  "method": "DELETE",
+  "path": "/email/labels/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "email",
+  "name": "listRules",
+  "method": "GET",
+  "path": "/email/rules",
+  "pathParams": []
+ },
+ {
+  "prop": "email",
+  "name": "addRule",
+  "method": "POST",
+  "path": "/email/rules",
+  "pathParams": []
+ },
+ {
+  "prop": "email",
+  "name": "updateRule",
+  "method": "PATCH",
+  "path": "/email/rules/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "email",
+  "name": "deleteRule",
+  "method": "DELETE",
+  "path": "/email/rules/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "email",
+  "name": "listTemplates",
+  "method": "GET",
+  "path": "/email/templates",
+  "pathParams": []
+ },
+ {
+  "prop": "email",
+  "name": "deleteTemplate",
+  "method": "DELETE",
+  "path": "/email/templates/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "email",
+  "name": "listSuppressions",
+  "method": "GET",
+  "path": "/email/suppressions",
+  "pathParams": []
+ },
+ {
+  "prop": "email",
+  "name": "removeSuppression",
+  "method": "DELETE",
+  "path": "/email/suppressions",
+  "pathParams": []
+ },
+ {
+  "prop": "email",
+  "name": "listOtpRelays",
+  "method": "GET",
+  "path": "/email/otp-relays",
+  "pathParams": []
+ },
+ {
+  "prop": "email",
+  "name": "addOtpRelay",
+  "method": "POST",
+  "path": "/email/otp-relays",
+  "pathParams": []
+ },
+ {
+  "prop": "email",
+  "name": "verifyOtpRelay",
+  "method": "POST",
+  "path": "/email/otp-relays/{id}/verify",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "email",
+  "name": "resendOtpRelay",
+  "method": "POST",
+  "path": "/email/otp-relays/{id}/resend",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "email",
+  "name": "testOtpRelay",
+  "method": "POST",
+  "path": "/email/otp-relays/{id}/test",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "email",
+  "name": "toggleOtpRelay",
+  "method": "PATCH",
+  "path": "/email/otp-relays/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "email",
+  "name": "deleteOtpRelay",
+  "method": "DELETE",
+  "path": "/email/otp-relays/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "email",
+  "name": "senderIcon",
+  "method": "GET",
+  "path": "/email/sender-icon/{domain}",
+  "pathParams": [
+   "domain"
+  ]
+ },
+ {
+  "prop": "tts",
+  "name": "getSay",
+  "method": "GET",
+  "path": "/tts/say",
+  "pathParams": []
+ },
+ {
+  "prop": "tts",
+  "name": "sayPost",
+  "method": "POST",
+  "path": "/tts/say",
+  "pathParams": []
+ },
+ {
+  "prop": "tts",
+  "name": "info",
+  "method": "GET",
+  "path": "/public/tts/info",
+  "pathParams": []
+ },
+ {
+  "prop": "ai",
+  "name": "models",
+  "method": "GET",
+  "path": "/ai/models",
+  "pathParams": []
+ },
+ {
+  "prop": "ai",
+  "name": "balance",
+  "method": "GET",
+  "path": "/ai/balance",
+  "pathParams": []
+ },
+ {
+  "prop": "ai",
+  "name": "chat",
+  "method": "POST",
+  "path": "/ai/chat/completions",
+  "pathParams": []
+ },
+ {
+  "prop": "ai",
+  "name": "images",
+  "method": "POST",
+  "path": "/ai/images/generations",
+  "pathParams": []
+ },
+ {
+  "prop": "ai",
+  "name": "embeddings",
+  "method": "POST",
+  "path": "/ai/embeddings",
+  "pathParams": []
+ },
+ {
+  "prop": "ai",
+  "name": "moderations",
+  "method": "POST",
+  "path": "/ai/moderations",
+  "pathParams": []
+ },
+ {
+  "prop": "ai",
+  "name": "transcriptions",
+  "method": "POST",
+  "path": "/ai/audio/transcriptions",
+  "pathParams": []
+ },
+ {
+  "prop": "ai",
+  "name": "decisions",
+  "method": "POST",
+  "path": "/ai/decisions",
+  "pathParams": []
+ },
+ {
+  "prop": "ai",
+  "name": "rerank",
+  "method": "POST",
+  "path": "/ai/rerank",
+  "pathParams": []
+ },
+ {
+  "prop": "ai",
+  "name": "audio",
+  "method": "POST",
+  "path": "/ai/audio/generations",
+  "pathParams": []
+ },
+ {
+  "prop": "video",
+  "name": "models",
+  "method": "GET",
+  "path": "/video/models",
+  "pathParams": []
+ },
+ {
+  "prop": "video",
+  "name": "create",
+  "method": "POST",
+  "path": "/video/jobs",
+  "pathParams": []
+ },
+ {
+  "prop": "video",
+  "name": "list",
+  "method": "GET",
+  "path": "/video/jobs",
+  "pathParams": []
+ },
+ {
+  "prop": "video",
+  "name": "get",
+  "method": "GET",
+  "path": "/video/jobs/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "video",
+  "name": "cancel",
+  "method": "POST",
+  "path": "/video/jobs/{id}/cancel",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "video",
+  "name": "file",
+  "method": "GET",
+  "path": "/video/jobs/{id}/file",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "verify",
+  "name": "info",
+  "method": "GET",
+  "path": "/verify/info",
+  "pathParams": []
+ },
+ {
+  "prop": "verify",
+  "name": "create",
+  "method": "POST",
+  "path": "/verify/sessions",
+  "pathParams": []
+ },
+ {
+  "prop": "verify",
+  "name": "list",
+  "method": "GET",
+  "path": "/verify/sessions",
+  "pathParams": []
+ },
+ {
+  "prop": "verify",
+  "name": "get",
+  "method": "GET",
+  "path": "/verify/sessions/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "verify",
+  "name": "cancel",
+  "method": "POST",
+  "path": "/verify/sessions/{id}/cancel",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "verify",
+  "name": "stats",
+  "method": "GET",
+  "path": "/verify/stats",
+  "pathParams": []
+ },
+ {
+  "prop": "verify",
+  "name": "publicInfo",
+  "method": "GET",
+  "path": "/verify/{token}",
+  "pathParams": [
+   "token"
+  ]
+ },
+ {
+  "prop": "verify",
+  "name": "publicConfirm",
+  "method": "POST",
+  "path": "/verify/{token}/confirm",
+  "pathParams": [
+   "token"
+  ]
+ },
+ {
+  "prop": "verify",
+  "name": "publicResend",
+  "method": "POST",
+  "path": "/verify/{token}/resend",
+  "pathParams": [
+   "token"
+  ]
+ },
+ {
+  "prop": "services",
+  "name": "availability",
+  "method": "GET",
+  "path": "/services/availability",
+  "pathParams": []
+ },
+ {
+  "prop": "services",
+  "name": "prices",
+  "method": "GET",
+  "path": "/services/prices",
+  "pathParams": []
+ },
+ {
+  "prop": "services",
+  "name": "intlRates",
+  "method": "GET",
+  "path": "/services/international/rates",
+  "pathParams": []
+ },
+ {
+  "prop": "services",
+  "name": "voicefiles",
+  "method": "GET",
+  "path": "/services/voicefile/files",
+  "pathParams": []
+ },
+ {
+  "prop": "services",
+  "name": "smartApps",
+  "method": "GET",
+  "path": "/services/smart/apps",
+  "pathParams": []
+ },
+ {
+  "prop": "services",
+  "name": "route",
+  "method": "GET",
+  "path": "/services/{product}/route",
+  "pathParams": [
+   "product"
+  ]
+ },
+ {
+  "prop": "services",
+  "name": "audience",
+  "method": "GET",
+  "path": "/services/{product}/audience",
+  "pathParams": [
+   "product"
+  ]
+ },
+ {
+  "prop": "services",
+  "name": "quote",
+  "method": "POST",
+  "path": "/services/{product}/quote",
+  "pathParams": [
+   "product"
+  ]
+ },
+ {
+  "prop": "services",
+  "name": "create",
+  "method": "POST",
+  "path": "/services/{product}",
+  "pathParams": [
+   "product"
+  ]
+ },
+ {
+  "prop": "services",
+  "name": "list",
+  "method": "GET",
+  "path": "/services/{product}",
+  "pathParams": [
+   "product"
+  ]
+ },
+ {
+  "prop": "services",
+  "name": "get",
+  "method": "GET",
+  "path": "/services/{product}/{id}",
+  "pathParams": [
+   "product",
+   "id"
+  ]
+ },
+ {
+  "prop": "services",
+  "name": "refresh",
+  "method": "POST",
+  "path": "/services/{product}/{id}/refresh",
+  "pathParams": [
+   "product",
+   "id"
+  ]
+ },
+ {
+  "prop": "services",
+  "name": "cancel",
+  "method": "POST",
+  "path": "/services/{product}/{id}/cancel",
+  "pathParams": [
+   "product",
+   "id"
+  ]
+ },
+ {
+  "prop": "voip",
+  "name": "price",
+  "method": "GET",
+  "path": "/voip/price",
+  "pathParams": []
+ },
+ {
+  "prop": "voip",
+  "name": "call",
+  "method": "POST",
+  "path": "/voip/calls",
+  "pathParams": []
+ },
+ {
+  "prop": "voip",
+  "name": "calls",
+  "method": "GET",
+  "path": "/voip/calls",
+  "pathParams": []
+ },
+ {
+  "prop": "voip",
+  "name": "otp",
+  "method": "POST",
+  "path": "/voip/otp",
+  "pathParams": []
+ },
+ {
+  "prop": "voip",
+  "name": "live",
+  "method": "GET",
+  "path": "/voip/live",
+  "pathParams": []
+ },
+ {
+  "prop": "linkTracker",
+  "name": "send",
+  "method": "POST",
+  "path": "/link-tracker/send",
+  "pathParams": []
+ },
+ {
+  "prop": "linkTracker",
+  "name": "holdouts",
+  "method": "GET",
+  "path": "/link-tracker/holdouts",
+  "pathParams": []
+ },
+ {
+  "prop": "linkTracker",
+  "name": "holdoutNow",
+  "method": "POST",
+  "path": "/link-tracker/holdouts/{id}/send-now",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "linkTracker",
+  "name": "campaigns",
+  "method": "GET",
+  "path": "/link-tracker/campaigns",
+  "pathParams": []
+ },
+ {
+  "prop": "linkTracker",
+  "name": "campaign",
+  "method": "GET",
+  "path": "/link-tracker/campaigns/{batchId}",
+  "pathParams": [
+   "batchId"
+  ]
+ },
+ {
+  "prop": "numberBanks",
+  "name": "list",
+  "method": "GET",
+  "path": "/number-banks",
+  "pathParams": []
+ },
+ {
+  "prop": "numberBanks",
+  "name": "facets",
+  "method": "GET",
+  "path": "/number-banks/{id}/facets",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "numberBanks",
+  "name": "quote",
+  "method": "POST",
+  "path": "/number-banks/quote",
+  "pathParams": []
+ },
+ {
+  "prop": "numberBanks",
+  "name": "send",
+  "method": "POST",
+  "path": "/number-banks/send",
+  "pathParams": []
+ },
+ {
+  "prop": "projectSms",
+  "name": "send",
+  "method": "POST",
+  "path": "/project-sms/send",
+  "pathParams": []
+ },
+ {
+  "prop": "projectSms",
+  "name": "pattern",
+  "method": "POST",
+  "path": "/project-sms/pattern",
+  "pathParams": []
+ },
+ {
+  "prop": "projectSms",
+  "name": "quote",
+  "method": "POST",
+  "path": "/project-sms/quote",
+  "pathParams": []
+ },
+ {
+  "prop": "projectSms",
+  "name": "messages",
+  "method": "GET",
+  "path": "/project-sms/messages",
+  "pathParams": []
+ },
+ {
+  "prop": "projectSms",
+  "name": "usage",
+  "method": "GET",
+  "path": "/project-sms/usage",
+  "pathParams": []
+ },
+ {
+  "prop": "bots",
+  "name": "info",
+  "method": "GET",
+  "path": "/botbuilder/info",
+  "pathParams": []
+ },
+ {
+  "prop": "bots",
+  "name": "list",
+  "method": "GET",
+  "path": "/botbuilder/bots",
+  "pathParams": []
+ },
+ {
+  "prop": "bots",
+  "name": "get",
+  "method": "GET",
+  "path": "/botbuilder/bots/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "bots",
+  "name": "customers",
+  "method": "GET",
+  "path": "/botbuilder/bots/{id}/customers",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "bots",
+  "name": "subscribers",
+  "method": "GET",
+  "path": "/botbuilder/bots/{id}/subscribers",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "bots",
+  "name": "messages",
+  "method": "GET",
+  "path": "/botbuilder/bots/{id}/messages",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "bots",
+  "name": "stats",
+  "method": "GET",
+  "path": "/botbuilder/bots/{id}/stats",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "bots",
+  "name": "shopOrders",
+  "method": "GET",
+  "path": "/botbuilder/bots/{id}/shop/orders",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "bots",
+  "name": "shopStats",
+  "method": "GET",
+  "path": "/botbuilder/bots/{id}/shop/stats",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "bots",
+  "name": "send",
+  "method": "POST",
+  "path": "/botbuilder/bots/{id}/send",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "bots",
+  "name": "otp",
+  "method": "POST",
+  "path": "/botbuilder/bots/{id}/otp",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "push",
+  "name": "listApps",
+  "method": "GET",
+  "path": "/sdk-apps",
+  "pathParams": []
+ },
+ {
+  "prop": "push",
+  "name": "getApp",
+  "method": "GET",
+  "path": "/sdk-apps/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "push",
+  "name": "createApp",
+  "method": "POST",
+  "path": "/sdk-apps",
+  "pathParams": []
+ },
+ {
+  "prop": "push",
+  "name": "updateApp",
+  "method": "PATCH",
+  "path": "/sdk-apps/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "push",
+  "name": "appCredential",
+  "method": "PUT",
+  "path": "/sdk-apps/{id}/credential",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "push",
+  "name": "rotateApp",
+  "method": "POST",
+  "path": "/sdk-apps/{id}/rotate-key",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "push",
+  "name": "moveApp",
+  "method": "POST",
+  "path": "/sdk-apps/{id}/move",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "push",
+  "name": "deleteApp",
+  "method": "DELETE",
+  "path": "/sdk-apps/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "push",
+  "name": "listDevices",
+  "method": "GET",
+  "path": "/sdk-apps/{id}/devices",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "push",
+  "name": "device",
+  "method": "GET",
+  "path": "/sdk-apps/{id}/devices/{deviceId}",
+  "pathParams": [
+   "id",
+   "deviceId"
+  ]
+ },
+ {
+  "prop": "push",
+  "name": "deleteDevice",
+  "method": "DELETE",
+  "path": "/sdk-apps/{id}/devices/{deviceId}",
+  "pathParams": [
+   "id",
+   "deviceId"
+  ]
+ },
+ {
+  "prop": "push",
+  "name": "contactLookup",
+  "method": "GET",
+  "path": "/sdk-apps/{id}/contacts",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "push",
+  "name": "deviceLink",
+  "method": "PUT",
+  "path": "/sdk-apps/{id}/devices/{deviceId}/contact",
+  "pathParams": [
+   "id",
+   "deviceId"
+  ]
+ },
+ {
+  "prop": "push",
+  "name": "deviceUnlink",
+  "method": "DELETE",
+  "path": "/sdk-apps/{id}/devices/{deviceId}/contact",
+  "pathParams": [
+   "id",
+   "deviceId"
+  ]
+ },
+ {
+  "prop": "push",
+  "name": "send",
+  "method": "POST",
+  "path": "/sdk-apps/{id}/send",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "push",
+  "name": "cancelMessage",
+  "method": "POST",
+  "path": "/sdk-apps/{id}/messages/{messageId}/cancel",
+  "pathParams": [
+   "id",
+   "messageId"
+  ]
+ },
+ {
+  "prop": "push",
+  "name": "listMessages",
+  "method": "GET",
+  "path": "/sdk-apps/{id}/messages",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "push",
+  "name": "messageStats",
+  "method": "GET",
+  "path": "/sdk-apps/{id}/messages/{messageId}/stats",
+  "pathParams": [
+   "id",
+   "messageId"
+  ]
+ },
+ {
+  "prop": "push",
+  "name": "messagesCsv",
+  "method": "GET",
+  "path": "/sdk-apps/{id}/messages/export.csv",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "push",
+  "name": "analytics",
+  "method": "GET",
+  "path": "/sdk-apps/{id}/analytics",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "push",
+  "name": "insights",
+  "method": "GET",
+  "path": "/sdk-apps/{id}/insights",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "push",
+  "name": "transports",
+  "method": "GET",
+  "path": "/sdk-apps/{id}/transports",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "push",
+  "name": "setApns",
+  "method": "PUT",
+  "path": "/sdk-apps/{id}/apns",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "push",
+  "name": "deleteApns",
+  "method": "DELETE",
+  "path": "/sdk-apps/{id}/apns",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "push",
+  "name": "setWebpush",
+  "method": "POST",
+  "path": "/sdk-apps/{id}/webpush",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "push",
+  "name": "deleteWebpush",
+  "method": "DELETE",
+  "path": "/sdk-apps/{id}/webpush",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "push",
+  "name": "listAutomations",
+  "method": "GET",
+  "path": "/sdk-apps/{id}/automations",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "push",
+  "name": "createAutomation",
+  "method": "POST",
+  "path": "/sdk-apps/{id}/automations",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "push",
+  "name": "updateAutomation",
+  "method": "PATCH",
+  "path": "/sdk-apps/{id}/automations/{aid}",
+  "pathParams": [
+   "id",
+   "aid"
+  ]
+ },
+ {
+  "prop": "push",
+  "name": "deleteAutomation",
+  "method": "DELETE",
+  "path": "/sdk-apps/{id}/automations/{aid}",
+  "pathParams": [
+   "id",
+   "aid"
+  ]
+ },
+ {
+  "prop": "push",
+  "name": "automationRuns",
+  "method": "GET",
+  "path": "/sdk-apps/{id}/automations/{aid}/runs",
+  "pathParams": [
+   "id",
+   "aid"
+  ]
+ },
+ {
+  "prop": "push",
+  "name": "listForms",
+  "method": "GET",
+  "path": "/sdk-apps/{id}/forms",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "push",
+  "name": "createForm",
+  "method": "POST",
+  "path": "/sdk-apps/{id}/forms",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "push",
+  "name": "updateForm",
+  "method": "PATCH",
+  "path": "/sdk-apps/{id}/forms/{fid}",
+  "pathParams": [
+   "id",
+   "fid"
+  ]
+ },
+ {
+  "prop": "push",
+  "name": "deleteForm",
+  "method": "DELETE",
+  "path": "/sdk-apps/{id}/forms/{fid}",
+  "pathParams": [
+   "id",
+   "fid"
+  ]
+ },
+ {
+  "prop": "push",
+  "name": "formStats",
+  "method": "GET",
+  "path": "/sdk-apps/{id}/forms/{fid}/stats",
+  "pathParams": [
+   "id",
+   "fid"
+  ]
+ },
+ {
+  "prop": "push",
+  "name": "listFeeds",
+  "method": "GET",
+  "path": "/sdk-apps/{id}/feeds",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "push",
+  "name": "createFeed",
+  "method": "POST",
+  "path": "/sdk-apps/{id}/feeds",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "push",
+  "name": "updateFeed",
+  "method": "PATCH",
+  "path": "/sdk-apps/{id}/feeds/{fid}",
+  "pathParams": [
+   "id",
+   "fid"
+  ]
+ },
+ {
+  "prop": "push",
+  "name": "deleteFeed",
+  "method": "DELETE",
+  "path": "/sdk-apps/{id}/feeds/{fid}",
+  "pathParams": [
+   "id",
+   "fid"
+  ]
+ },
+ {
+  "prop": "push",
+  "name": "checkFeed",
+  "method": "POST",
+  "path": "/sdk-apps/{id}/feeds/{fid}/check",
+  "pathParams": [
+   "id",
+   "fid"
+  ]
+ },
+ {
+  "prop": "voipRouting",
+  "name": "listRoutes",
+  "method": "GET",
+  "path": "/voip/routes",
+  "pathParams": []
+ },
+ {
+  "prop": "voipRouting",
+  "name": "putRoute",
+  "method": "PUT",
+  "path": "/voip/routes/{numberId}",
+  "pathParams": [
+   "numberId"
+  ]
+ },
+ {
+  "prop": "voipRouting",
+  "name": "deleteRoute",
+  "method": "DELETE",
+  "path": "/voip/routes/{numberId}",
+  "pathParams": [
+   "numberId"
+  ]
+ },
+ {
+  "prop": "voipRouting",
+  "name": "routePreview",
+  "method": "GET",
+  "path": "/voip/routes/{numberId}/preview",
+  "pathParams": [
+   "numberId"
+  ]
+ },
+ {
+  "prop": "voipRouting",
+  "name": "listGroups",
+  "method": "GET",
+  "path": "/voip/groups",
+  "pathParams": []
+ },
+ {
+  "prop": "voipRouting",
+  "name": "createGroup",
+  "method": "POST",
+  "path": "/voip/groups",
+  "pathParams": []
+ },
+ {
+  "prop": "voipRouting",
+  "name": "updateGroup",
+  "method": "PUT",
+  "path": "/voip/groups/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipRouting",
+  "name": "deleteGroup",
+  "method": "DELETE",
+  "path": "/voip/groups/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipRouting",
+  "name": "listIvrs",
+  "method": "GET",
+  "path": "/voip/ivrs",
+  "pathParams": []
+ },
+ {
+  "prop": "voipRouting",
+  "name": "createIvr",
+  "method": "POST",
+  "path": "/voip/ivrs",
+  "pathParams": []
+ },
+ {
+  "prop": "voipRouting",
+  "name": "updateIvr",
+  "method": "PUT",
+  "path": "/voip/ivrs/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipRouting",
+  "name": "deleteIvr",
+  "method": "DELETE",
+  "path": "/voip/ivrs/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipRouting",
+  "name": "listTimeConditions",
+  "method": "GET",
+  "path": "/voip/time-conditions",
+  "pathParams": []
+ },
+ {
+  "prop": "voipRouting",
+  "name": "createTimeCondition",
+  "method": "POST",
+  "path": "/voip/time-conditions",
+  "pathParams": []
+ },
+ {
+  "prop": "voipRouting",
+  "name": "updateTimeCondition",
+  "method": "PUT",
+  "path": "/voip/time-conditions/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipRouting",
+  "name": "deleteTimeCondition",
+  "method": "DELETE",
+  "path": "/voip/time-conditions/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipRouting",
+  "name": "listExtensions",
+  "method": "GET",
+  "path": "/voip/extensions",
+  "pathParams": []
+ },
+ {
+  "prop": "voipRouting",
+  "name": "createExtension",
+  "method": "POST",
+  "path": "/voip/extensions",
+  "pathParams": []
+ },
+ {
+  "prop": "voipRouting",
+  "name": "updateExtension",
+  "method": "PUT",
+  "path": "/voip/extensions/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipRouting",
+  "name": "deleteExtension",
+  "method": "DELETE",
+  "path": "/voip/extensions/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipSip",
+  "name": "list",
+  "method": "GET",
+  "path": "/voip/sip-accounts",
+  "pathParams": []
+ },
+ {
+  "prop": "voipSip",
+  "name": "create",
+  "method": "POST",
+  "path": "/voip/sip-accounts",
+  "pathParams": []
+ },
+ {
+  "prop": "voipSip",
+  "name": "update",
+  "method": "PATCH",
+  "path": "/voip/sip-accounts/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipSip",
+  "name": "config",
+  "method": "GET",
+  "path": "/voip/sip-accounts/{id}/config",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipSip",
+  "name": "credentials",
+  "method": "POST",
+  "path": "/voip/sip-accounts/{id}/credentials",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipSip",
+  "name": "sync",
+  "method": "POST",
+  "path": "/voip/sip-accounts/{id}/sync",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipSip",
+  "name": "rotate",
+  "method": "POST",
+  "path": "/voip/sip-accounts/{id}/rotate",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipSip",
+  "name": "delete",
+  "method": "DELETE",
+  "path": "/voip/sip-accounts/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipSip",
+  "name": "settings",
+  "method": "PUT",
+  "path": "/voip/sip-accounts/{id}/settings",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipLive",
+  "name": "hangup",
+  "method": "POST",
+  "path": "/voip/calls/{id}/hangup",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipLive",
+  "name": "hold",
+  "method": "POST",
+  "path": "/voip/calls/{id}/hold",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipLive",
+  "name": "transfer",
+  "method": "POST",
+  "path": "/voip/calls/{id}/transfer",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipLive",
+  "name": "spy",
+  "method": "POST",
+  "path": "/voip/calls/{id}/spy",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipLive",
+  "name": "listConferences",
+  "method": "GET",
+  "path": "/voip/conferences",
+  "pathParams": []
+ },
+ {
+  "prop": "voipLive",
+  "name": "createConference",
+  "method": "POST",
+  "path": "/voip/conferences",
+  "pathParams": []
+ },
+ {
+  "prop": "voipLive",
+  "name": "addParticipant",
+  "method": "POST",
+  "path": "/voip/conferences/{id}/participants",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipLive",
+  "name": "endConference",
+  "method": "POST",
+  "path": "/voip/conferences/{id}/end",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipCampaign",
+  "name": "list",
+  "method": "GET",
+  "path": "/voip/campaigns",
+  "pathParams": []
+ },
+ {
+  "prop": "voipCampaign",
+  "name": "create",
+  "method": "POST",
+  "path": "/voip/campaigns",
+  "pathParams": []
+ },
+ {
+  "prop": "voipCampaign",
+  "name": "get",
+  "method": "GET",
+  "path": "/voip/campaigns/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipCampaign",
+  "name": "targets",
+  "method": "GET",
+  "path": "/voip/campaigns/{id}/targets",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipCampaign",
+  "name": "results",
+  "method": "GET",
+  "path": "/voip/campaigns/{id}/results",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipCampaign",
+  "name": "start",
+  "method": "POST",
+  "path": "/voip/campaigns/{id}/start",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipCampaign",
+  "name": "pause",
+  "method": "POST",
+  "path": "/voip/campaigns/{id}/pause",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipCampaign",
+  "name": "cancel",
+  "method": "POST",
+  "path": "/voip/campaigns/{id}/cancel",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipCampaign",
+  "name": "createVoiceConfirm",
+  "method": "POST",
+  "path": "/voice-confirm",
+  "pathParams": []
+ },
+ {
+  "prop": "voipCampaign",
+  "name": "listVoiceConfirm",
+  "method": "GET",
+  "path": "/voice-confirm",
+  "pathParams": []
+ },
+ {
+  "prop": "voipCampaign",
+  "name": "getVoiceConfirm",
+  "method": "GET",
+  "path": "/voice-confirm/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipCampaign",
+  "name": "otpVoices",
+  "method": "GET",
+  "path": "/voip/otp-voices",
+  "pathParams": []
+ },
+ {
+  "prop": "voipRecords",
+  "name": "list",
+  "method": "GET",
+  "path": "/voip/recordings",
+  "pathParams": []
+ },
+ {
+  "prop": "voipRecords",
+  "name": "get",
+  "method": "GET",
+  "path": "/voip/recordings/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipRecords",
+  "name": "link",
+  "method": "POST",
+  "path": "/voip/recordings/{id}/link",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipRecords",
+  "name": "transcribe",
+  "method": "POST",
+  "path": "/voip/recordings/{id}/transcribe",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipRecords",
+  "name": "delete",
+  "method": "DELETE",
+  "path": "/voip/recordings/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipReports",
+  "name": "summary",
+  "method": "GET",
+  "path": "/voip/reports/summary",
+  "pathParams": []
+ },
+ {
+  "prop": "voipReports",
+  "name": "calls",
+  "method": "GET",
+  "path": "/voip/reports/calls",
+  "pathParams": []
+ },
+ {
+  "prop": "voipReports",
+  "name": "csv",
+  "method": "GET",
+  "path": "/voip/reports/calls.csv",
+  "pathParams": []
+ },
+ {
+  "prop": "voipReports",
+  "name": "listBlock",
+  "method": "GET",
+  "path": "/voip/blocklist",
+  "pathParams": []
+ },
+ {
+  "prop": "voipReports",
+  "name": "addBlock",
+  "method": "POST",
+  "path": "/voip/blocklist",
+  "pathParams": []
+ },
+ {
+  "prop": "voipReports",
+  "name": "removeBlock",
+  "method": "DELETE",
+  "path": "/voip/blocklist/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipReports",
+  "name": "pricingMine",
+  "method": "GET",
+  "path": "/voip/pricing",
+  "pathParams": []
+ },
+ {
+  "prop": "voipFlow",
+  "name": "list",
+  "method": "GET",
+  "path": "/voip/flows",
+  "pathParams": []
+ },
+ {
+  "prop": "voipFlow",
+  "name": "get",
+  "method": "GET",
+  "path": "/voip/flows/{numberId}",
+  "pathParams": [
+   "numberId"
+  ]
+ },
+ {
+  "prop": "voipFlow",
+  "name": "save",
+  "method": "PUT",
+  "path": "/voip/flows/{numberId}",
+  "pathParams": [
+   "numberId"
+  ]
+ },
+ {
+  "prop": "voipFlow",
+  "name": "delete",
+  "method": "DELETE",
+  "path": "/voip/flows/{numberId}",
+  "pathParams": [
+   "numberId"
+  ]
+ },
+ {
+  "prop": "voipFlow",
+  "name": "publish",
+  "method": "POST",
+  "path": "/voip/flows/{numberId}/publish",
+  "pathParams": [
+   "numberId"
+  ]
+ },
+ {
+  "prop": "voipFlow",
+  "name": "unpublish",
+  "method": "POST",
+  "path": "/voip/flows/{numberId}/unpublish",
+  "pathParams": [
+   "numberId"
+  ]
+ },
+ {
+  "prop": "voipFlow",
+  "name": "import",
+  "method": "POST",
+  "path": "/voip/flows/{numberId}/import",
+  "pathParams": [
+   "numberId"
+  ]
+ },
+ {
+  "prop": "voipFlow",
+  "name": "simulate",
+  "method": "POST",
+  "path": "/voip/flows/{numberId}/simulate",
+  "pathParams": [
+   "numberId"
+  ]
+ },
+ {
+  "prop": "voipFlow",
+  "name": "check",
+  "method": "POST",
+  "path": "/voip/flows/check",
+  "pathParams": []
+ },
+ {
+  "prop": "voipFlow",
+  "name": "layout",
+  "method": "POST",
+  "path": "/voip/flows/layout",
+  "pathParams": []
+ },
+ {
+  "prop": "voipFlow",
+  "name": "ai",
+  "method": "POST",
+  "path": "/voip/flows/ai/draft",
+  "pathParams": []
+ },
+ {
+  "prop": "voipNotify",
+  "name": "listSecrets",
+  "method": "GET",
+  "path": "/voip/notify/secrets",
+  "pathParams": []
+ },
+ {
+  "prop": "voipNotify",
+  "name": "createSecret",
+  "method": "POST",
+  "path": "/voip/notify/secrets",
+  "pathParams": []
+ },
+ {
+  "prop": "voipNotify",
+  "name": "deleteSecret",
+  "method": "DELETE",
+  "path": "/voip/notify/secrets/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipNotify",
+  "name": "notifyJobs",
+  "method": "GET",
+  "path": "/voip/notify/jobs",
+  "pathParams": []
+ },
+ {
+  "prop": "voipNotify",
+  "name": "listDialActions",
+  "method": "GET",
+  "path": "/voip/dial-actions",
+  "pathParams": []
+ },
+ {
+  "prop": "voipNotify",
+  "name": "createDialAction",
+  "method": "POST",
+  "path": "/voip/dial-actions",
+  "pathParams": []
+ },
+ {
+  "prop": "voipNotify",
+  "name": "updateDialAction",
+  "method": "PUT",
+  "path": "/voip/dial-actions/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipNotify",
+  "name": "deleteDialAction",
+  "method": "DELETE",
+  "path": "/voip/dial-actions/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipWorkspaces",
+  "name": "list",
+  "method": "GET",
+  "path": "/voip/workspaces",
+  "pathParams": []
+ },
+ {
+  "prop": "voipWorkspaces",
+  "name": "create",
+  "method": "POST",
+  "path": "/voip/workspaces",
+  "pathParams": []
+ },
+ {
+  "prop": "voipWorkspaces",
+  "name": "get",
+  "method": "GET",
+  "path": "/voip/workspaces/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipWorkspaces",
+  "name": "rename",
+  "method": "PATCH",
+  "path": "/voip/workspaces/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipWorkspaces",
+  "name": "delete",
+  "method": "DELETE",
+  "path": "/voip/workspaces/{id}",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipWorkspaces",
+  "name": "rotateAgent",
+  "method": "POST",
+  "path": "/voip/workspaces/{id}/agent/rotate",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipWorkspaces",
+  "name": "getServer",
+  "method": "GET",
+  "path": "/voip/workspaces/{id}/server",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipWorkspaces",
+  "name": "putServer",
+  "method": "PUT",
+  "path": "/voip/workspaces/{id}/server",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipWorkspaces",
+  "name": "attachNumber",
+  "method": "POST",
+  "path": "/voip/workspaces/{id}/numbers",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipWorkspaces",
+  "name": "detachNumber",
+  "method": "DELETE",
+  "path": "/voip/workspaces/{id}/numbers/{numberId}",
+  "pathParams": [
+   "id",
+   "numberId"
+  ]
+ },
+ {
+  "prop": "voipWorkspaces",
+  "name": "registerOwnNumbers",
+  "method": "POST",
+  "path": "/voip/workspaces/{id}/own-numbers",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipWorkspaces",
+  "name": "createTrunk",
+  "method": "POST",
+  "path": "/voip/workspaces/{id}/trunks",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipWorkspaces",
+  "name": "trunkPlatform",
+  "method": "POST",
+  "path": "/voip/workspaces/{id}/trunks/platform",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipWorkspaces",
+  "name": "updateTrunk",
+  "method": "PUT",
+  "path": "/voip/workspaces/{id}/trunks/{trunkId}",
+  "pathParams": [
+   "id",
+   "trunkId"
+  ]
+ },
+ {
+  "prop": "voipWorkspaces",
+  "name": "loginTrunk",
+  "method": "POST",
+  "path": "/voip/workspaces/{id}/trunks/{trunkId}/login",
+  "pathParams": [
+   "id",
+   "trunkId"
+  ]
+ },
+ {
+  "prop": "voipWorkspaces",
+  "name": "syncTrunk",
+  "method": "POST",
+  "path": "/voip/workspaces/{id}/trunks/{trunkId}/sync",
+  "pathParams": [
+   "id",
+   "trunkId"
+  ]
+ },
+ {
+  "prop": "voipWorkspaces",
+  "name": "checkTrunk",
+  "method": "POST",
+  "path": "/voip/workspaces/{id}/trunks/check",
+  "pathParams": [
+   "id"
+  ]
+ },
+ {
+  "prop": "voipWorkspaces",
+  "name": "deleteTrunk",
+  "method": "DELETE",
+  "path": "/voip/workspaces/{id}/trunks/{trunkId}",
+  "pathParams": [
+   "id",
+   "trunkId"
+  ]
+ }
+]
