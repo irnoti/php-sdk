@@ -17,7 +17,7 @@ final class NumberBanks
      *
      * `GET /number-banks` · scope `sms.read`
      *
-     * بانک‌های شمارهٔ در دسترس برای ارسال هدفمند به مخاطبان خارج از دفترچهٔ شما.
+     * بانک‌های شماره در دسترس برای ارسال هدفمند به مخاطبان خارج از دفترچه شما.
      */
     public function list(): mixed
     {
@@ -37,16 +37,16 @@ final class NumberBanks
     }
 
     /**
-     * برآورد هزینهٔ ارسال از بانک
+     * برآورد هزینه ارسال از بانک
      *
      * `POST /number-banks/quote` · scope `sms.read`
      *
-     * هزینهٔ ارسال به `count` شمارهٔ فیلترشده را بدون ارسال محاسبه می‌کند.
+     * هزینه ارسال به `count` شماره فیلترشده را بدون ارسال محاسبه می‌کند.
      *
      * @param array{bankId: string, count: int, filters?: array<string,mixed>, lineId?: string|int|float, text: string} $params
-     *   - `bankId`: شناسهٔ بانک.
-     *   - `count`: تعداد شمارهٔ هدف.
-     *   - `filters`: `{ operator?: mci|irancell|rightel|other, province?, city?, tag? }`؛ همهٔ شروط با هم اعمال می‌شود.
+     *   - `bankId`: شناسه بانک.
+     *   - `count`: تعداد شماره هدف.
+     *   - `filters`: `{ operator?: mci|irancell|rightel|other, province?, city?, tag? }`؛ همه شروط با هم اعمال می‌شود.
      *   - `lineId`: خط فرستنده.
      *   - `text`: متن پیام (حداکثر ۱۰۰۰ نویسه).
      */
@@ -60,15 +60,15 @@ final class NumberBanks
      *
      * `POST /number-banks/send` · scope `sms.send`
      *
-     * پیام را برای `count` شمارهٔ فیلترشده از بانک می‌فرستد؛ کارمزد بانک و هزینهٔ پیامک با هم کسر می‌شود.
+     * پیام را برای `count` شماره فیلترشده از بانک می‌فرستد؛ کارمزد بانک و هزینه پیامک با هم کسر می‌شود.
      *
      * @param array{bankId: string, count: int, filters?: array<string,mixed>, lineId?: string|int|float, text: string, idempotencyKey?: string} $params
-     *   - `bankId`: شناسهٔ بانک.
-     *   - `count`: تعداد شمارهٔ هدف.
-     *   - `filters`: `{ operator?: mci|irancell|rightel|other, province?, city?, tag? }`؛ همهٔ شروط با هم اعمال می‌شود.
+     *   - `bankId`: شناسه بانک.
+     *   - `count`: تعداد شماره هدف.
+     *   - `filters`: `{ operator?: mci|irancell|rightel|other, province?, city?, tag? }`؛ همه شروط با هم اعمال می‌شود.
      *   - `lineId`: خط فرستنده.
      *   - `text`: متن پیام.
-     *   - `idempotencyKey`: کلید یکتا (حداکثر ۱۰۰ نویسه). ارسال دوباره با همان کلید، کار تکراری نمی‌سازد و نتیجهٔ قبلی را برمی‌گرداند.
+     *   - `idempotencyKey`: کلید یکتا (حداکثر ۱۰۰ نویسه). ارسال دوباره با همان کلید، کار تکراری نمی‌سازد و نتیجه قبلی را برمی‌گرداند.
      */
     public function send(array $params): mixed
     {

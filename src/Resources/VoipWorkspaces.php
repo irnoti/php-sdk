@@ -25,11 +25,11 @@ final class VoipWorkspaces
     }
 
     /**
-     * ساخت پروژهٔ VoIP
+     * ساخت پروژه VoIP
      *
      * `POST /voip/workspaces` · scope `sms.send`
      *
-     * پروژهٔ تازه با یکی از چهار حالت می‌سازد.
+     * پروژه تازه با یکی از چهار حالت می‌سازد.
      *
      * @param array{name: string, mode: string} $params
      *   - `name`: نام پروژه (حداکثر ۸۰ نویسه).
@@ -41,7 +41,7 @@ final class VoipWorkspaces
     }
 
     /**
-     * جزئیات پروژهٔ VoIP
+     * جزئیات پروژه VoIP
      *
      * `GET /voip/workspaces/{id}` · scope `sms.read`
      *
@@ -53,7 +53,7 @@ final class VoipWorkspaces
     }
 
     /**
-     * تغییر نام پروژهٔ VoIP
+     * تغییر نام پروژه VoIP
      *
      * `PATCH /voip/workspaces/{id}` · scope `sms.send`
      *
@@ -68,7 +68,7 @@ final class VoipWorkspaces
     }
 
     /**
-     * حذف پروژهٔ VoIP
+     * حذف پروژه VoIP
      *
      * `DELETE /voip/workspaces/{id}` · scope `sms.send`
      *
@@ -104,14 +104,14 @@ final class VoipWorkspaces
     }
 
     /**
-     * ذخیرهٔ تنظیم سرور
+     * ذخیره تنظیم سرور
      *
      * `PUT /voip/workspaces/{id}/server` · scope `sms.send`
      *
      * دامنه، آدرس و پورت‌های SIP، آدرس‌های پشتیبان و سقف کانال سانترال را ذخیره می‌کند.
      *
      * @param array{sipDomain?: string, sipHost?: string, sipBackupHosts?: string[], sipUdpPort?: int, sipTcpPort?: int, sipTlsPort?: int, sipWsUrl?: string, maxChannels?: int} $params
-     *   - `sipDomain`: دامنهٔ SIP.
+     *   - `sipDomain`: دامنه SIP.
      *   - `sipHost`: آدرس اصلی سرور.
      *   - `sipBackupHosts`: آدرس‌های پشتیبان.
      *   - `sipUdpPort`: پورت UDP.
@@ -126,14 +126,14 @@ final class VoipWorkspaces
     }
 
     /**
-     * اتصال شمارهٔ خریداری‌شده
+     * اتصال شماره خریداری‌شده
      *
      * `POST /voip/workspaces/{id}/numbers` · scope `sms.send`
      *
-     * شمارهٔ خریداری‌شده را به پروژه وصل می‌کند.
+     * شماره خریداری‌شده را به پروژه وصل می‌کند.
      *
      * @param array{numberId: string} $params
-     *   - `numberId`: شناسهٔ شمارهٔ خریداری‌شده.
+     *   - `numberId`: شناسه شماره خریداری‌شده.
      */
     public function attachNumber(string|int $id, array $params): mixed
     {
@@ -193,14 +193,14 @@ final class VoipWorkspaces
     }
 
     /**
-     * ساخت ترانک روی شمارهٔ ما
+     * ساخت ترانک روی شماره ما
      *
      * `POST /voip/workspaces/{id}/trunks/platform` · scope `sms.send`
      *
-     * برای شمارهٔ خریداری‌شده، ترانک پلتفرم می‌سازد تا سانترال شما با آن تماس بگیرد.
+     * برای شماره خریداری‌شده، ترانک پلتفرم می‌سازد تا سانترال شما با آن تماس بگیرد.
      *
      * @param array{numberId: string, name?: string, allowedIps?: string[], transport?: string} $params
-     *   - `numberId`: شناسهٔ شماره.
+     *   - `numberId`: شناسه شماره.
      *   - `name`: نام ترانک.
      *   - `allowedIps`: IP یا CIDR مجاز (تا ۱۰).
      *   - `transport`: `udp`، `tcp` یا `tls`.

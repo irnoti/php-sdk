@@ -62,7 +62,7 @@ final class VoipLive
      * یک سرپرست را به تماس وصل می‌کند.
      *
      * @param array{supervisor: string, mode?: string} $params
-     *   - `supervisor`: شمارهٔ سرپرست.
+     *   - `supervisor`: شماره سرپرست.
      *   - `mode`: `listen` (پیش‌فرض)، `whisper` یا `barge`.
      */
     public function spy(string|int $id, array $params): mixed
@@ -92,7 +92,7 @@ final class VoipLive
      * @param array{name: string, participants?: string[], callerId?: string} $params
      *   - `name`: نام.
      *   - `participants`: شماره‌ها (حداکثر ۲۰).
-     *   - `callerId`: شمارهٔ نمایشی.
+     *   - `callerId`: شماره نمایشی.
      */
     public function createConference(array $params): mixed
     {
@@ -108,7 +108,7 @@ final class VoipLive
      *
      * @param array{number: string, callerId?: string} $params
      *   - `number`: شماره.
-     *   - `callerId`: شمارهٔ نمایشی.
+     *   - `callerId`: شماره نمایشی.
      */
     public function addParticipant(string|int $id, array $params): mixed
     {

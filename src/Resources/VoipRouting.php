@@ -266,7 +266,7 @@ final class VoipRouting
      * داخلی جدید.
      *
      * @param array{number: string, name: string, sipAccountId?: string, forwardTo?: string[], ringTimeoutSec?: int} $params
-     *   - `number`: شمارهٔ داخلی (۲ تا ۸ رقم).
+     *   - `number`: شماره داخلی (۲ تا ۸ رقم).
      *   - `name`: نام (≤۸۰).
      *   - `sipAccountId`: سافت‌فونی که زنگ می‌خورد.
      *   - `forwardTo`: شماره‌هایی که هم‌زمان زنگ می‌خورند (حداکثر ۵).
@@ -285,7 +285,7 @@ final class VoipRouting
      * داخلی را بازنویسی می‌کند.
      *
      * @param array{number: string, name: string, sipAccountId?: string, forwardTo?: string[], ringTimeoutSec?: int} $params
-     *   - `number`: شمارهٔ داخلی (۲ تا ۸ رقم).
+     *   - `number`: شماره داخلی (۲ تا ۸ رقم).
      *   - `name`: نام (≤۸۰).
      *   - `sipAccountId`: سافت‌فونی که زنگ می‌خورد.
      *   - `forwardTo`: شماره‌هایی که هم‌زمان زنگ می‌خورند (حداکثر ۵).

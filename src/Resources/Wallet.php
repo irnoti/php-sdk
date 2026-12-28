@@ -29,11 +29,11 @@ final class Wallet
      *
      * `GET /wallet/transactions` · scope `wallet.read`
      *
-     * تاریخچهٔ تراکنش‌های مالی (شارژ، کسر، بازگشت).
+     * تاریخچه تراکنش‌های مالی (شارژ، کسر، بازگشت).
      *
      * @param array{page?: int, pageSize?: int} $params
-     *   - `page`: شمارهٔ صفحه.
-     *   - `pageSize`: اندازهٔ صفحه.
+     *   - `page`: شماره صفحه.
+     *   - `pageSize`: اندازه صفحه.
      */
     public function transactions(array $params = []): mixed
     {

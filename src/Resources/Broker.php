@@ -25,7 +25,7 @@ final class Broker
     }
 
     /**
-     * مشاهدهٔ یک ربات
+     * مشاهده یک ربات
      *
      * `GET /broker/bots/{id}` · scope `broker.read`
      *
@@ -131,7 +131,7 @@ final class Broker
      * پیام‌های رسیده به ربات را بخوانید (getUpdates)، بدون نیاز به سرور وب‌هوک.
      *
      * @param array{offset?: int|float, limit?: int|float, timeout?: int|float, allowedUpdates?: string[]} $params
-     *   - `offset`: شناسهٔ اولین آپدیت موردنظر.
+     *   - `offset`: شناسه اولین آپدیت موردنظر.
      *   - `limit`: ۱ تا ۱۰۰ (پیش‌فرض ۱۰۰).
      *   - `timeout`: ثانیه، حداکثر ۲۵.
      *   - `allowedUpdates`: نوع آپدیت‌های موردنظر.
@@ -188,10 +188,10 @@ final class Broker
      *
      * `POST /broker/bots/{id}/move` · scope `broker.write`
      *
-     * ربات را به یک پروژهٔ سازمانی منتقل می‌کند.
+     * ربات را به یک پروژه سازمانی منتقل می‌کند.
      *
      * @param array{projectId: string} $params
-     *   - `projectId`: شناسهٔ پروژهٔ مقصد.
+     *   - `projectId`: شناسه پروژه مقصد.
      */
     public function move(string|int $id, array $params): mixed
     {

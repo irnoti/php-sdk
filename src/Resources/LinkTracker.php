@@ -20,11 +20,11 @@ final class LinkTracker
      * پیامک حاوی لینک کوتاه یکتا برای هر گیرنده؛ کلیک‌ها شمارش می‌شود و می‌توانید آزمون A/B بگیرید.
      *
      * @param array{lineId?: string|int|float, text: string, url: string, variants?: string[], holdoutPercent?: int, decideAfterMinutes?: int, to?: string[], groupIds?: string[]} $params
-     *   - `lineId`: شناسهٔ خط فرستنده.
+     *   - `lineId`: شناسه خط فرستنده.
      *   - `text`: متن پیام (حداکثر ۹۰۰ نویسه) با `{link}`.
      *   - `url`: نشانی مقصد (http/https، حداکثر ۵۰۰ نویسه).
-     *   - `variants`: تا ۲ نسخهٔ دیگرِ متن برای آزمون A/B.
-     *   - `holdoutPercent`: درصد مخاطبانِ نگه‌داشته برای ارسال برندهٔ آزمون (۱۰ تا ۷۰).
+     *   - `variants`: تا ۲ نسخه دیگرِ متن برای آزمون A/B.
+     *   - `holdoutPercent`: درصد مخاطبانِ نگه‌داشته برای ارسال برنده آزمون (۱۰ تا ۷۰).
      *   - `decideAfterMinutes`: پس از چند دقیقه برنده تعیین شود (۱۵ تا ۱۰٬۰۸۰).
      *   - `to`: شماره‌های گیرنده (حداکثر ۱۰٬۰۰۰).
      *   - `groupIds`: گروه‌های دفترچه تلفن. حداقل یکی از `to` یا `groupIds` الزامی است.
@@ -47,7 +47,7 @@ final class LinkTracker
     }
 
     /**
-     * تعیین فوری برندهٔ آزمون
+     * تعیین فوری برنده آزمون
      *
      * `POST /link-tracker/holdouts/{id}/send-now` · scope `sms.send`
      *

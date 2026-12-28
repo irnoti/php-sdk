@@ -13,7 +13,7 @@ final class Voip
     }
 
     /**
-     * تعرفهٔ تماس
+     * تعرفه تماس
      *
      * `GET /voip/price` · scope `sms.read`
      *
@@ -32,9 +32,9 @@ final class Voip
      * ابتدا با `from` تماس می‌گیرد و پس از پاسخ، به `to` وصل می‌کند.
      *
      * @param array{from: string, to: string, callerId?: string, projectId?: string, record?: bool, recordConsent?: bool} $params
-     *   - `from`: شمارهٔ اول (۱۰ تا ۱۵ رقم).
-     *   - `to`: شمارهٔ مقصد.
-     *   - `callerId`: شمارهٔ نمایشی از خطوط خودتان.
+     *   - `from`: شماره اول (۱۰ تا ۱۵ رقم).
+     *   - `to`: شماره مقصد.
+     *   - `callerId`: شماره نمایشی از خطوط خودتان.
      *   - `projectId`: پروژه.
      *   - `record`: ضبط تماس.
      *   - `recordConsent`: تأیید اطلاع‌رسانی ضبط به طرفین؛ با `record` الزامی است.
@@ -45,7 +45,7 @@ final class Voip
     }
 
     /**
-     * تاریخچهٔ تماس‌ها
+     * تاریخچه تماس‌ها
      *
      * `GET /voip/calls` · scope `sms.read`
      *

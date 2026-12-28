@@ -103,10 +103,10 @@ final class Phonebook
      *
      * @param array{q?: string, page?: int, pageSize?: int, take?: int, after?: string} $params
      *   - `q`: عبارت جست‌وجو.
-     *   - `page`: شمارهٔ صفحه.
-     *   - `pageSize`: اندازهٔ صفحه.
+     *   - `page`: شماره صفحه.
+     *   - `pageSize`: اندازه صفحه.
      *   - `take`: تعداد (حالت مکان‌نما).
-     *   - `after`: شناسهٔ آخرین ردیف صفحهٔ قبل.
+     *   - `after`: شناسه آخرین ردیف صفحه قبل.
      */
     public function listGroupContacts(string|int $id, array $params = []): mixed
     {
@@ -136,7 +136,7 @@ final class Phonebook
      * مخاطبین موجود را به گروه هم اضافه می‌کند (عضویت در چند گروه ممکن است).
      *
      * @param array{contactIds: string[]} $params
-     *   - `contactIds`: شناسهٔ مخاطبین.
+     *   - `contactIds`: شناسه مخاطبین.
      */
     public function addGroupMembers(string|int $id, array $params): mixed
     {
@@ -163,7 +163,7 @@ final class Phonebook
      * چند مخاطب را یک‌جا از گروه بیرون می‌آورد.
      *
      * @param array{contactIds: string[]} $params
-     *   - `contactIds`: شناسهٔ مخاطبین.
+     *   - `contactIds`: شناسه مخاطبین.
      */
     public function removeGroupMembers(string|int $id, array $params): mixed
     {
@@ -171,19 +171,19 @@ final class Phonebook
     }
 
     /**
-     * همهٔ مخاطبان
+     * همه مخاطبان
      *
      * `GET /phonebook/contacts` · scope `phonebook.read`
      *
-     * همهٔ افراد دفترچه (پیامک، ایمیل، دستگاه‌های اپ، فرم‌ها).
+     * همه افراد دفترچه (پیامک، ایمیل، دستگاه‌های اپ، فرم‌ها).
      *
      * @param array{q?: string, groupless?: string, page?: int, pageSize?: int, take?: int, after?: string} $params
      *   - `q`: عبارت جست‌وجو.
      *   - `groupless`: `1` یا `true` برای مخاطبان بدون گروه.
-     *   - `page`: شمارهٔ صفحه.
-     *   - `pageSize`: اندازهٔ صفحه.
+     *   - `page`: شماره صفحه.
+     *   - `pageSize`: اندازه صفحه.
      *   - `take`: تعداد (حالت مکان‌نما).
-     *   - `after`: شناسهٔ آخرین ردیف.
+     *   - `after`: شناسه آخرین ردیف.
      */
     public function listContacts(array $params = []): mixed
     {
@@ -198,7 +198,7 @@ final class Phonebook
      * یک مخاطب با جزئیات کامل می‌سازد و می‌تواند هم‌زمان به گروه‌ها اضافه کند.
      *
      * @param array{mobile?: string, email?: string, name?: string, lastName?: string, company?: string, city?: string, note?: string, birth?: string, fields?: array<string,mixed>, groupIds?: string[], optedOut?: bool} $params
-     *   - `mobile`: شمارهٔ موبایل.
+     *   - `mobile`: شماره موبایل.
      *   - `email`: ایمیل.
      *   - `name`: نام.
      *   - `lastName`: نام خانوادگی.
@@ -220,10 +220,10 @@ final class Phonebook
      *
      * `POST /phonebook/contacts/delete` · scope `phonebook.write`
      *
-     * چند مخاطب را از همهٔ گروه‌ها، ایمیل و دستگاه‌ها حذف می‌کند.
+     * چند مخاطب را از همه گروه‌ها، ایمیل و دستگاه‌ها حذف می‌کند.
      *
      * @param array{contactIds: string[]} $params
-     *   - `contactIds`: شناسهٔ مخاطبین.
+     *   - `contactIds`: شناسه مخاطبین.
      */
     public function deleteContacts(array $params): mixed
     {
