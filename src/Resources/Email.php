@@ -20,7 +20,7 @@ final class Email
      * ارسال ایمیل تراکنشی با متن/HTML، پیوست، قالب و زمان‌بندی.
      *
      * @param array{from: string, fromName?: string, to: string|string[], cc?: string[], bcc?: string[], replyTo?: string, subject?: string, text?: string, html?: string, attachments?: array<int,array<string,mixed>>, headers?: array<string,mixed>, tags?: string[], scheduledAt?: string|\DateTimeInterface, template?: array<string,mixed>, idempotencyKey?: string} $params
-     *   - `from`: نشانی فرستنده (صندوق شما یا دامنهٔ تأییدشده).
+     *   - `from`: نشانی فرستنده (صندوق شما یا دامنه تأییدشده).
      *   - `fromName`: نام نمایشی فرستنده.
      *   - `to`: گیرنده(ها)؛ حداکثر به تعداد مجاز بسته (پیش‌فرض ۵۰ در کل to/cc/bcc).
      *   - `cc`: رونوشت.
@@ -64,7 +64,7 @@ final class Email
      *   - `status`: `queued|sending|sent|delivered|bounced|failed|complained|canceled`
      *   - `source`: `panel|api|smtp|system`
      *   - `q`: جستجو در موضوع و فرستنده.
-     *   - `before`: شناسه برای صفحهٔ بعد.
+     *   - `before`: شناسه برای صفحه بعد.
      *   - `limit`: تا ۲۰۰ (پیش‌فرض ۵۰).
      */
     public function listOutbound(array $params = []): mixed
@@ -77,7 +77,7 @@ final class Email
      *
      * `POST /email/outbound/{id}/cancel` · scope `email.send`
      *
-     * نامهٔ زمان‌بندی‌شدهٔ هنوز ارسال‌نشده را لغو و هزینه را برمی‌گرداند.
+     * نامه زمان‌بندی‌شده هنوز ارسال‌نشده را لغو و هزینه را برمی‌گرداند.
      */
     public function cancel(string|int $id): mixed
     {
@@ -128,14 +128,14 @@ final class Email
      * نامه‌های صندوق با پوشه، دسته، جستجو و صفحه‌بندی.
      *
      * @param array{mailboxId?: string, folder?: string, category?: string, q?: string, unread?: bool, starred?: bool, hasAttachment?: bool, before?: string, limit?: int|float} $params
-     *   - `mailboxId`: یک صندوق (پیش‌فرض: همهٔ صندوق‌ها).
+     *   - `mailboxId`: یک صندوق (پیش‌فرض: همه صندوق‌ها).
      *   - `folder`: پیش‌فرض `inbox`.
-     *   - `category`: دستهٔ صندوق ورودی.
-     *   - `q`: جستجو در همهٔ پوشه‌ها.
+     *   - `category`: دسته صندوق ورودی.
+     *   - `q`: جستجو در همه پوشه‌ها.
      *   - `unread`: فقط خوانده‌نشده.
      *   - `starred`: فقط ستاره‌دار.
      *   - `hasAttachment`: فقط با پیوست.
-     *   - `before`: صفحهٔ بعد.
+     *   - `before`: صفحه بعد.
      *   - `limit`: تا ۱۰۰.
      */
     public function listMessages(array $params = []): mixed
@@ -221,10 +221,10 @@ final class Email
      *
      * `POST /email/mailboxes` · scope `email.manage`
      *
-     * برای دامنهٔ خود صندوق (و زیرمجموعه) بسازید.
+     * برای دامنه خود صندوق (و زیرمجموعه) بسازید.
      *
      * @param array{domainId: string, local: string, displayName?: string, password?: string, quotaMb?: int|float, parentId?: string} $params
-     *   - `domainId`: شناسهٔ دامنه.
+     *   - `domainId`: شناسه دامنه.
      *   - `local`: بخش قبل از @.
      *   - `displayName`: نام نمایشی.
      *   - `password`: حداقل ۱۰ نویسه.
@@ -274,7 +274,7 @@ final class Email
      *
      * `GET /email/me` · scope `email.read`
      *
-     * اشتراک فعال، سقف‌ها، سهمیهٔ ماهانه، بستهٔ ارسال و موجودی کیف پول برای ایمیل.
+     * اشتراک فعال، سقف‌ها، سهمیه ماهانه، بسته ارسال و موجودی کیف پول برای ایمیل.
      */
     public function me(): mixed
     {
@@ -330,7 +330,7 @@ final class Email
      *
      * `GET /email/counts` · scope `email.read`
      *
-     * تعداد نامهٔ خوانده‌نشده به تفکیک پوشه و دسته، به‌همراه ستاره‌دارها و پیش‌نویس‌ها.
+     * تعداد نامه خوانده‌نشده به تفکیک پوشه و دسته، به‌همراه ستاره‌دارها و پیش‌نویس‌ها.
      *
      * @param array{mailboxId?: string} $params
      *   - `mailboxId`: فقط یک صندوق.
@@ -341,11 +341,11 @@ final class Email
     }
 
     /**
-     * رشتهٔ گفتگو
+     * رشته گفتگو
      *
      * `GET /email/threads/{threadId}` · scope `email.read`
      *
-     * همهٔ نامه‌های یک گفتگو به ترتیب زمان.
+     * همه نامه‌های یک گفتگو به ترتیب زمان.
      */
     public function thread(string|int $threadId): mixed
     {
@@ -386,14 +386,14 @@ final class Email
     }
 
     /**
-     * ذخیرهٔ پیش‌نویس
+     * ذخیره پیش‌نویس
      *
      * `POST /email/drafts` · scope `email.manage`
      *
      * پیش‌نویس جدید می‌سازد یا با `id` پیش‌نویس موجود را ویرایش می‌کند.
      *
      * @param array{id?: string, mailboxId: string, to?: string[], cc?: string[], bcc?: string[], subject?: string, text?: string, html?: string} $params
-     *   - `id`: شناسهٔ پیش‌نویس برای ویرایش.
+     *   - `id`: شناسه پیش‌نویس برای ویرایش.
      *   - `mailboxId`: صندوق مبدا.
      *   - `to`: گیرندگان.
      *   - `cc`: رونوشت.
@@ -412,7 +412,7 @@ final class Email
      *
      * `POST /email/messages/empty` · scope `email.manage`
      *
-     * همهٔ نامه‌های پوشهٔ `trash` یا `spam` را برای همیشه حذف می‌کند.
+     * همه نامه‌های پوشه `trash` یا `spam` را برای همیشه حذف می‌کند.
      *
      * @param array{folder: string, mailboxId?: string} $params
      *   - `folder`: `trash` یا `spam`.
@@ -443,7 +443,7 @@ final class Email
      *
      * `GET /email/mailboxes` · scope `email.read`
      *
-     * صندوق‌های سازمانی و حساب‌های شخصی متصل‌شدهٔ شما، و صندوق‌هایی که به شما تخصیص داده شده است.
+     * صندوق‌های سازمانی و حساب‌های شخصی متصل‌شده شما، و صندوق‌هایی که به شما تخصیص داده شده است.
      */
     public function listMailboxes(): mixed
     {
@@ -467,14 +467,14 @@ final class Email
      *
      * `PATCH /email/mailboxes/{id}` · scope `email.manage`
      *
-     * نام نمایشی، امضا، پاسخ خودکار، تخصیص به همکار و سهمیهٔ فضا را تغییر می‌دهد.
+     * نام نمایشی، امضا، پاسخ خودکار، تخصیص به همکار و سهمیه فضا را تغییر می‌دهد.
      *
      * @param array{displayName?: string|null, signature?: string|null, autoReply?: array<string,mixed>|null, assigneeUserId?: string|null, quotaMb?: int|float, portalEnabled?: bool} $params
      *   - `displayName`: نام نمایشی.
      *   - `signature`: امضای خودکار (حداکثر ۵۰۰۰ نویسه).
      *   - `autoReply`: `{enabled, subject, body, until?}`.
-     *   - `assigneeUserId`: شناسهٔ همکاری که صندوق به او تخصیص می‌یابد.
-     *   - `quotaMb`: سهمیهٔ فضا (۵۰ تا ۱٬۰۰۰٬۰۰۰ مگابایت).
+     *   - `assigneeUserId`: شناسه همکاری که صندوق به او تخصیص می‌یابد.
+     *   - `quotaMb`: سهمیه فضا (۵۰ تا ۱٬۰۰۰٬۰۰۰ مگابایت).
      *   - `portalEnabled`: دسترسی به وب‌میل.
      */
     public function updateMailbox(string|int $id, array $params = []): mixed
@@ -502,7 +502,7 @@ final class Email
      *
      * `DELETE /email/mailboxes/{id}` · scope `email.manage`
      *
-     * صندوق و همهٔ نامه‌های آن را حذف می‌کند.
+     * صندوق و همه نامه‌های آن را حذف می‌کند.
      */
     public function deleteMailbox(string|int $id): mixed
     {
@@ -526,7 +526,7 @@ final class Email
      *
      * `PUT /email/domains/{id}/catch-all` · scope `email.manage`
      *
-     * نامهٔ ارسال‌شده به هر نشانی ناموجود دامنه را به یک صندوق می‌رساند.
+     * نامه ارسال‌شده به هر نشانی ناموجود دامنه را به یک صندوق می‌رساند.
      *
      * @param array{address: string|null} $params
      *   - `address`: نشانی مقصد یا null.
@@ -541,7 +541,7 @@ final class Email
      *
      * `DELETE /email/domains/{id}` · scope `email.manage`
      *
-     * دامنه با همهٔ صندوق‌ها، نام‌های مستعار و نامه‌هایش حذف می‌شود.
+     * دامنه با همه صندوق‌ها، نام‌های مستعار و نامه‌هایش حذف می‌شود.
      */
     public function deleteDomain(string|int $id): mixed
     {
@@ -634,7 +634,7 @@ final class Email
      *   - `phone`: تلفن.
      *   - `note`: یادداشت (حداکثر ۵۰۰ نویسه).
      *   - `groups`: گروه‌ها (حداکثر ۱۰).
-     *   - `isBlocked`: مسدود؛ نامهٔ این فرستنده به هرزنامه می‌رود.
+     *   - `isBlocked`: مسدود؛ نامه این فرستنده به هرزنامه می‌رود.
      */
     public function addContact(array $params): mixed
     {
@@ -655,7 +655,7 @@ final class Email
      *   - `phone`: تلفن.
      *   - `note`: یادداشت (حداکثر ۵۰۰ نویسه).
      *   - `groups`: گروه‌ها (حداکثر ۱۰).
-     *   - `isBlocked`: مسدود؛ نامهٔ این فرستنده به هرزنامه می‌رود.
+     *   - `isBlocked`: مسدود؛ نامه این فرستنده به هرزنامه می‌رود.
      */
     public function updateContact(string|int $id, array $params = []): mixed
     {
@@ -679,7 +679,7 @@ final class Email
      *
      * `GET /email/contacts.csv` · scope `email.read`
      *
-     * همهٔ مخاطبین به‌صورت فایل CSV.
+     * همه مخاطبین به‌صورت فایل CSV.
      */
     public function contactsCsv(): mixed
     {
@@ -765,7 +765,7 @@ final class Email
      *
      * `DELETE /email/labels/{id}` · scope `email.manage`
      *
-     * برچسب را از همهٔ نامه‌ها برمی‌دارد.
+     * برچسب را از همه نامه‌ها برمی‌دارد.
      */
     public function deleteLabel(string|int $id): mixed
     {
@@ -777,7 +777,7 @@ final class Email
      *
      * `GET /email/rules` · scope `email.read`
      *
-     * قوانین خودکار پردازش نامهٔ ورودی.
+     * قوانین خودکار پردازش نامه ورودی.
      */
     public function listRules(): mixed
     {
@@ -794,7 +794,7 @@ final class Email
      * @param array{name: string, mailboxId?: string|null, matchAll?: bool, conditions: array<int,array<string,mixed>>, actions: array<int,array<string,mixed>>, sort?: int|float, enabled?: bool} $params
      *   - `name`: نام قانون.
      *   - `mailboxId`: فقط یک صندوق؛ null یعنی همه.
-     *   - `matchAll`: true یعنی همهٔ شرط‌ها (و)، false یعنی هرکدام (یا). پیش‌فرض true.
+     *   - `matchAll`: true یعنی همه شرط‌ها (و)، false یعنی هرکدام (یا). پیش‌فرض true.
      *   - `conditions`: `{field, op, value?}`؛ field: from، to، subject، body، hasAttachment، category؛ op: contains، equals، startsWith، endsWith، not_contains، is_true (حداکثر ۱۰).
      *   - `actions`: یکی از: `{type:"move",folder}`، `{type:"label",labelId}`، `markRead`، `star`، `{type:"forward",to}`، `{type:"category",category}`، `stop` (حداکثر ۱۰).
      *   - `sort`: ترتیب اجرا؛ کوچک‌تر زودتر.
@@ -815,7 +815,7 @@ final class Email
      * @param array{name?: string, mailboxId?: string|null, matchAll?: bool, conditions?: array<int,array<string,mixed>>, actions?: array<int,array<string,mixed>>, sort?: int|float, enabled?: bool} $params
      *   - `name`: نام قانون.
      *   - `mailboxId`: فقط یک صندوق؛ null یعنی همه.
-     *   - `matchAll`: true یعنی همهٔ شرط‌ها (و)، false یعنی هرکدام (یا). پیش‌فرض true.
+     *   - `matchAll`: true یعنی همه شرط‌ها (و)، false یعنی هرکدام (یا). پیش‌فرض true.
      *   - `conditions`: `{field, op, value?}`؛ field: from، to، subject، body، hasAttachment، category؛ op: contains، equals، startsWith، endsWith، not_contains، is_true (حداکثر ۱۰).
      *   - `actions`: یکی از: `{type:"move",folder}`، `{type:"label",labelId}`، `markRead`، `star`، `{type:"forward",to}`، `{type:"category",category}`، `stop` (حداکثر ۱۰).
      *   - `sort`: ترتیب اجرا؛ کوچک‌تر زودتر.
@@ -843,7 +843,7 @@ final class Email
      *
      * `GET /email/templates` · scope `email.read`
      *
-     * قالب‌های ذخیره‌شدهٔ ارسال.
+     * قالب‌های ذخیره‌شده ارسال.
      */
     public function listTemplates(): mixed
     {
@@ -910,7 +910,7 @@ final class Email
      *
      * @param array{channel: string, target: string, mailbox?: string, senderContains?: string, label?: string} $params
      *   - `channel`: کانال مقصد.
-     *   - `target`: شمارهٔ موبایل یا شناسهٔ گفتگو.
+     *   - `target`: شماره موبایل یا شناسه گفتگو.
      *   - `mailbox`: فقط این صندوق.
      *   - `senderContains`: فقط فرستنده‌ای که نشانی‌اش شامل این متن است.
      *   - `label`: برچسب نمایشی.
@@ -991,7 +991,7 @@ final class Email
      *
      * `GET /email/sender-icon/{domain}` · scope `email.read`
      *
-     * تصویر نمادِ دامنهٔ فرستنده برای نمایش در صندوق.
+     * تصویر نمادِ دامنه فرستنده برای نمایش در صندوق.
      */
     public function senderIcon(string|int $domain): mixed
     {

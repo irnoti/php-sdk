@@ -34,15 +34,15 @@ final class Verify
      * @param array{to?: string, bot?: array{id:string|int,ref:string}, lineId?: string|int|float, push?: array{appId:string|int,fallbackSms?:bool|array<string,mixed>}, mode?: 'code'|'link'|'both', length?: int, ttlSec?: int, maxAttempts?: int, redirectUrl?: string, callbackUrl?: string, clientRef?: string, brandName?: string, brandColor?: string} $params
      *   - `to`: موبایل مقصد.
      *   - `bot`: مقصد از طریق بات پیام‌رسان.
-     *   - `lineId`: شناسهٔ خط ارسال، یا `sandbox`.
+     *   - `lineId`: شناسه خط ارسال، یا `sandbox`.
      *   - `push`: ارسال به‌صورت پوش با بازگشت به پیامک؛ نیازمند `to`.
-     *   - `mode`: شیوهٔ تأیید.
+     *   - `mode`: شیوه تأیید.
      *   - `length`: طول کد، ۴ تا ۸.
      *   - `ttlSec`: اعتبار نشست به ثانیه، ۶۰ تا ۱۸۰۰.
      *   - `maxAttempts`: حداکثر تلاش، ۳ تا ۱۰.
      *   - `redirectUrl`: آدرس بازگشت کاربر پس از تأیید.
      *   - `callbackUrl`: آدرس وب‌هوک نتیجه.
-     *   - `clientRef`: شناسهٔ دلخواه شما (حداکثر ۱۰۰ نویسه).
+     *   - `clientRef`: شناسه دلخواه شما (حداکثر ۱۰۰ نویسه).
      *   - `brandName`: نام برند در صفحه و پیام.
      *   - `brandColor`: رنگ برند، مثل `#FF3300`.
      */
@@ -104,11 +104,11 @@ final class Verify
     }
 
     /**
-     * اطلاعات صفحهٔ تأیید
+     * اطلاعات صفحه تأیید
      *
      * `GET /verify/{token}`
      *
-     * اطلاعات نمایشی یک نشست تأیید برای صفحهٔ عمومی (بدون کلید).
+     * اطلاعات نمایشی یک نشست تأیید برای صفحه عمومی (بدون کلید).
      */
     public function publicInfo(string|int $token): mixed
     {
@@ -131,7 +131,7 @@ final class Verify
     }
 
     /**
-     * ارسال دوبارهٔ کد
+     * ارسال دوباره کد
      *
      * `POST /verify/{token}/resend`
      *

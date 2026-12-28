@@ -89,7 +89,7 @@ final class Bots
      *
      * `GET /botbuilder/bots/{id}/messages` · scope `bot.read`
      *
-     * تاریخچهٔ پیام‌هایی که ربات فرستاده.
+     * تاریخچه پیام‌هایی که ربات فرستاده.
      *
      * @param array{take?: int, before?: string} $params
      *   - `take`: تعداد (حداکثر ۲۰۰).
@@ -148,9 +148,9 @@ final class Bots
      * به یک مشترک (یا همه) پیام یا رسانه می‌فرستد.
      *
      * @param array{to: array<string,mixed>, message: array<string,mixed>, idempotencyKey?: string} $params
-     *   - `to`: مخاطب؛ دقیقاً یکی از `chatId`، `ref` (برچسب لینک عضویت)، `phone` (شمارهٔ ثبت‌شده در ربات) یا `all: true` (همهٔ مشترکین).
+     *   - `to`: مخاطب؛ دقیقاً یکی از `chatId`، `ref` (برچسب لینک عضویت)، `phone` (شماره ثبت‌شده در ربات) یا `all: true` (همه مشترکین).
      *   - `message`: `{ text?, parseMode?: HTML|Markdown, buttons?, media?: {type, url}, silent? }`؛ متن یا رسانه الزامی است (متن ≤۴۰۰۰ نویسه، کپشن ≤۱۰۰۰). دکمه‌ها آرایه‌ای از ردیف‌ها (هر ردیف ۱ تا ۴ دکمه با `url` یا `callback`)، و نشانی رسانه باید https باشد.
-     *   - `idempotencyKey`: کلید یکتا (حداکثر ۱۰۰ نویسه). ارسال دوباره با همان کلید، کار تکراری نمی‌سازد و نتیجهٔ قبلی را برمی‌گرداند.
+     *   - `idempotencyKey`: کلید یکتا (حداکثر ۱۰۰ نویسه). ارسال دوباره با همان کلید، کار تکراری نمی‌سازد و نتیجه قبلی را برمی‌گرداند.
      */
     public function send(string|int $id, array $params): mixed
     {
@@ -165,10 +165,10 @@ final class Bots
      * کدی عددی می‌سازد، برای مشترک می‌فرستد و خودِ کد را برمی‌گرداند.
      *
      * @param array{to: array<string,mixed>, length?: int, template?: string, idempotencyKey?: string} $params
-     *   - `to`: مخاطب؛ دقیقاً یکی از `chatId`، `ref` (برچسب لینک عضویت)، `phone` (شمارهٔ ثبت‌شده در ربات) یا `all: true` (همهٔ مشترکین).
+     *   - `to`: مخاطب؛ دقیقاً یکی از `chatId`، `ref` (برچسب لینک عضویت)، `phone` (شماره ثبت‌شده در ربات) یا `all: true` (همه مشترکین).
      *   - `length`: تعداد ارقام (۴ تا ۸).
      *   - `template`: متن پیام شامل `{code}`.
-     *   - `idempotencyKey`: کلید یکتا (حداکثر ۱۰۰ نویسه). ارسال دوباره با همان کلید، کار تکراری نمی‌سازد و نتیجهٔ قبلی را برمی‌گرداند.
+     *   - `idempotencyKey`: کلید یکتا (حداکثر ۱۰۰ نویسه). ارسال دوباره با همان کلید، کار تکراری نمی‌سازد و نتیجه قبلی را برمی‌گرداند.
      */
     public function otp(string|int $id, array $params): mixed
     {

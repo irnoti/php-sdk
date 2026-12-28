@@ -36,10 +36,10 @@ final class Video
      *   - `durationSec`: مدت ویدئو به ثانیه (۱ تا ۶۰، حداکثر طبق مدل).
      *   - `model`: کد مدل از `GET /video/models`؛ اگر نیاید استودیو انتخاب می‌کند.
      *   - `negativePrompt`: چیزهایی که نباید در ویدئو باشد (حداکثر ۱۰۰۰ نویسه).
-     *   - `imageMediaId`: شناسهٔ تصویر آپلودشده برای ساخت ویدئو از روی تصویر.
+     *   - `imageMediaId`: شناسه تصویر آپلودشده برای ساخت ویدئو از روی تصویر.
      *   - `aspect`: نسبت تصویر؛ پیش‌فرض `16:9`.
      *   - `resolution`: کیفیت؛ پیش‌فرض `720p`.
-     *   - `seed`: بذر تصادفی برای نتیجهٔ تکرارپذیر.
+     *   - `seed`: بذر تصادفی برای نتیجه تکرارپذیر.
      *   - `idempotencyKey`: کلید یکتا (حداکثر ۱۰۰ نویسه) برای جلوگیری از ثبت دوباره.
      */
     public function create(array $params): mixed
@@ -55,8 +55,8 @@ final class Video
      * کارهای ساخت ویدئوی شما، صفحه‌بندی‌شده.
      *
      * @param array{page?: int, pageSize?: int} $params
-     *   - `page`: شمارهٔ صفحه، پیش‌فرض ۱.
-     *   - `pageSize`: اندازهٔ صفحه، پیش‌فرض ۲۰.
+     *   - `page`: شماره صفحه، پیش‌فرض ۱.
+     *   - `pageSize`: اندازه صفحه، پیش‌فرض ۲۰.
      */
     public function list(array $params = []): mixed
     {

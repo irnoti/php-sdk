@@ -49,10 +49,10 @@ final class Push
      * @param array{name: string, serviceAccount: array<string,mixed>|string, projectId?: string, description?: string, logo?: string, platforms?: string[]} $params
      *   - `name`: نام اپ (۱ تا ۸۰ نویسه).
      *   - `serviceAccount`: فایل حساب سرویس Firebase.
-     *   - `projectId`: پروژهٔ سازمانی.
+     *   - `projectId`: پروژه سازمانی.
      *   - `description`: توضیح (≤۲۵۵).
      *   - `logo`: نشانی لوگو (http/https).
-     *   - `platforms`: زیرمجموعهٔ `android`، `ios`، `web`.
+     *   - `platforms`: زیرمجموعه `android`، `ios`، `web`.
      */
     public function createApp(array $params): mixed
     {
@@ -78,7 +78,7 @@ final class Push
     }
 
     /**
-     * جایگزینی اعتبارنامهٔ Firebase
+     * جایگزینی اعتبارنامه Firebase
      *
      * `PUT /sdk-apps/{id}/credential` · scope `broker.write`
      *
@@ -109,10 +109,10 @@ final class Push
      *
      * `POST /sdk-apps/{id}/move` · scope `broker.write`
      *
-     * اپ را به یک پروژهٔ سازمانی می‌برد.
+     * اپ را به یک پروژه سازمانی می‌برد.
      *
      * @param array{projectId: string} $params
-     *   - `projectId`: پروژهٔ مقصد.
+     *   - `projectId`: پروژه مقصد.
      */
     public function moveApp(string|int $id, array $params): mixed
     {
@@ -141,7 +141,7 @@ final class Push
      * @param array{page?: int, pageSize?: int, externalId?: string, status?: string, linked?: string, q?: string} $params
      *   - `page`: صفحه (پیش‌فرض ۱).
      *   - `pageSize`: اندازه (۱ تا ۱۰۰، پیش‌فرض ۲۵).
-     *   - `externalId`: شناسهٔ کاربر در سامانهٔ شما.
+     *   - `externalId`: شناسه کاربر در سامانه شما.
      *   - `status`: وضعیت دستگاه.
      *   - `linked`: `true` یا `false`.
      *   - `q`: جست‌وجو.
@@ -180,7 +180,7 @@ final class Push
      *
      * `GET /sdk-apps/{id}/contacts` · scope `broker.write`
      *
-     * مخاطبان دفترچهٔ مالک را بر اساس موبایل/ایمیل/نام می‌یابد.
+     * مخاطبان دفترچه مالک را بر اساس موبایل/ایمیل/نام می‌یابد.
      *
      * @param array{q?: string} $params
      *   - `q`: عبارت جست‌وجو (≤۱۰۰).
@@ -198,7 +198,7 @@ final class Push
      * دستگاه را به یک مخاطب موجود یا جدید وصل می‌کند.
      *
      * @param array{contactId?: string, contact?: array<string,mixed>} $params
-     *   - `contactId`: شناسهٔ مخاطب موجود.
+     *   - `contactId`: شناسه مخاطب موجود.
      *   - `contact`: مشخصات مخاطب جدید/به‌روزشده.
      */
     public function deviceLink(string|int $id, string|int $deviceId, array $params = []): mixed
@@ -223,14 +223,14 @@ final class Push
      *
      * `POST /sdk-apps/{id}/send` · scope `broker.write`
      *
-     * پوش را به همهٔ دستگاه‌ها، یک موضوع، شناسه‌ها، موبایل‌ها، گروه دفترچه یا یک بخش‌بندی می‌فرستد.
+     * پوش را به همه دستگاه‌ها، یک موضوع، شناسه‌ها، موبایل‌ها، گروه دفترچه یا یک بخش‌بندی می‌فرستد.
      *
      * @param array{message: array<string,mixed>, target: array<string,mixed>, sendAt?: string|\DateTimeInterface, sendLocal?: array<string,mixed>, quietHours?: array<string,mixed>, variants?: array<int,array<string,mixed>>, smsFallback?: array<string,mixed>} $params
      *   - `message`: محتوای پوش (عنوان، متن، تصویر، لینک، داده).
      *   - `target`: مخاطب (بالا).
      *   - `sendAt`: ارسال بعداً (حداکثر ۳۰ روز).
      *   - `sendLocal`: `{ time: "HH:MM" }` ارسال با ساعت محلی هر دستگاه؛ همراه `sendAt` نمی‌آید.
-     *   - `quietHours`: `{ from, to }` (HH:MM) بازهٔ سکوت؛ ممکن است از نیمه‌شب بگذرد.
+     *   - `quietHours`: `{ from, to }` (HH:MM) بازه سکوت؛ ممکن است از نیمه‌شب بگذرد.
      *   - `variants`: تا ۳ نسخه: `{ message, percent }`؛ جمع درصدها ≤۹۹.
      *   - `smsFallback`: `{ text }` پیامک جایگزین (فقط اپ شخصی).
      */
@@ -256,7 +256,7 @@ final class Push
      *
      * `GET /sdk-apps/{id}/messages` · scope `broker.read`
      *
-     * تاریخچهٔ پوش‌ها با وضعیت و شمارنده‌ها.
+     * تاریخچه پوش‌ها با وضعیت و شمارنده‌ها.
      *
      * @param array{page?: int, pageSize?: int} $params
      *   - `page`: صفحه.
@@ -272,7 +272,7 @@ final class Push
      *
      * `GET /sdk-apps/{id}/messages/{messageId}/stats` · scope `broker.read`
      *
-     * تحویل، باز شدن و کلیک و ریز هر نسخهٔ A/B.
+     * تحویل، باز شدن و کلیک و ریز هر نسخه A/B.
      */
     public function messageStats(string|int $id, string|int $messageId): mixed
     {
@@ -284,7 +284,7 @@ final class Push
      *
      * `GET /sdk-apps/{id}/messages/export.csv` · scope `broker.read`
      *
-     * همهٔ پوش‌های اپ را به‌صورت فایل CSV می‌دهد.
+     * همه پوش‌های اپ را به‌صورت فایل CSV می‌دهد.
      */
     public function messagesCsv(string|int $id): mixed
     {
@@ -296,7 +296,7 @@ final class Push
      *
      * `GET /sdk-apps/{id}/analytics` · scope `broker.read`
      *
-     * شمار دستگاه فعال، ارسال، تحویل و باز شدن در بازهٔ روزهای اخیر.
+     * شمار دستگاه فعال، ارسال، تحویل و باز شدن در بازه روزهای اخیر.
      *
      * @param array{days?: int} $params
      *   - `days`: تعداد روز.
@@ -341,9 +341,9 @@ final class Push
      * کلید APNs اپل را برای ارسال مستقیم به iOS ثبت می‌کند.
      *
      * @param array{keyId: string, teamId: string, bundleId: string, key: string, sandbox?: bool} $params
-     *   - `keyId`: شناسهٔ کلید (۱۰ نویسهٔ بزرگ/رقم).
-     *   - `teamId`: شناسهٔ تیم (۱۰ نویسه).
-     *   - `bundleId`: شناسهٔ بسته.
+     *   - `keyId`: شناسه کلید (۱۰ نویسه بزرگ/رقم).
+     *   - `teamId`: شناسه تیم (۱۰ نویسه).
+     *   - `bundleId`: شناسه بسته.
      *   - `key`: محتوای فایل `.p8`.
      *   - `sandbox`: محیط آزمایشی اپل.
      */
@@ -416,7 +416,7 @@ final class Push
      *   - `triggerEvent`: رویدادی که اپ گزارش می‌دهد و اجرا را آغاز می‌کند.
      *   - `cancelOnEvent`: رویدادی که اجرای در انتظار را لغو می‌کند (مثلاً خرید).
      *   - `delaySeconds`: تأخیر تا ارسال.
-     *   - `capHours`: حداقل فاصلهٔ دو ارسال برای یک دستگاه (ساعت، حداکثر ۲۱۶۰).
+     *   - `capHours`: حداقل فاصله دو ارسال برای یک دستگاه (ساعت، حداکثر ۲۱۶۰).
      *   - `message`: محتوای پوش.
      */
     public function createAutomation(string|int $id, array $params): mixed
@@ -566,7 +566,7 @@ final class Push
      * @param array{name: string, url: string, intervalMinutes?: int, maxPerRun?: int, target?: array<string,mixed>} $params
      *   - `name`: نام.
      *   - `url`: نشانی فید (۸ تا ۵۰۰ نویسه).
-     *   - `intervalMinutes`: بازهٔ بررسی (۱۵ تا ۱۴۴۰، پیش‌فرض ۶۰).
+     *   - `intervalMinutes`: بازه بررسی (۱۵ تا ۱۴۴۰، پیش‌فرض ۶۰).
      *   - `maxPerRun`: سقف مطلب در هر بررسی (۱ تا ۵، پیش‌فرض ۳).
      *   - `target`: مخاطب پوش؛ پیش‌فرض `{ all: true }`.
      */
@@ -583,7 +583,7 @@ final class Push
      * تنظیمات یا وضعیت فید را تغییر می‌دهد.
      *
      * @param array{intervalMinutes?: int, status?: string} $params
-     *   - `intervalMinutes`: بازهٔ بررسی.
+     *   - `intervalMinutes`: بازه بررسی.
      *   - `status`: `active` یا `paused`.
      */
     public function updateFeed(string|int $id, string|int $fid, array $params = []): mixed

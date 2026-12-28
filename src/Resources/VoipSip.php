@@ -45,7 +45,7 @@ final class VoipSip
      *
      * `PATCH /voip/sip-accounts/{id}` · scope `sms.send`
      *
-     * شمارهٔ داخلی حساب را عوض یا پاک (`null`) می‌کند.
+     * شماره داخلی حساب را عوض یا پاک (`null`) می‌کند.
      *
      * @param array{extension: string} $params
      *   - `extension`: داخلی جدید یا `null`.
@@ -72,7 +72,7 @@ final class VoipSip
      *
      * `POST /voip/sip-accounts/{id}/credentials` · scope `sms.send`
      *
-     * اعتبارنامهٔ ورود حساب را نشان می‌دهد.
+     * اعتبارنامه ورود حساب را نشان می‌دهد.
      */
     public function credentials(string|int $id): mixed
     {

@@ -21,9 +21,9 @@ final class Tts
      *
      * @param array{text: string, voice?: string, format?: string, key?: string} $params
      *   - `text`: متن فارسی؛ حداکثر ۱۵۰۰ حرف (تنظیم سامانه؛ در آزمایش رایگان کوتاه‌تر).
-     *   - `voice`: شناسهٔ صدا مثل char_teacher_lady؛ فهرست در GET /public/tts/info. پیش‌فرض: صدای پیش‌فرض سامانه.
+     *   - `voice`: شناسه صدا مثل char_teacher_lady؛ فهرست در GET /public/tts/info. پیش‌فرض: صدای پیش‌فرض سامانه.
      *   - `format`: wav8k (پیش‌فرض)، wav16k، sln، ulaw یا alaw.
-     *   - `key`: کلید API با دامنهٔ tts.say (به‌جای هدر Authorization، برای سانترال‌ها).
+     *   - `key`: کلید API با دامنه tts.say (به‌جای هدر Authorization، برای سانترال‌ها).
      */
     public function getSay(array $params): mixed
     {
@@ -35,11 +35,11 @@ final class Tts
      *
      * `POST /tts/say` · scope `tts.say` · sandbox OK
      *
-     * همان عملیات GET با بدنهٔ JSON؛ برای متن‌های بلند یا وقتی نمی‌خواهید متن در آدرس بیاید.
+     * همان عملیات GET با بدنه JSON؛ برای متن‌های بلند یا وقتی نمی‌خواهید متن در آدرس بیاید.
      *
      * @param array{text: string, voice?: string, format?: string} $params
      *   - `text`: متن فارسی.
-     *   - `voice`: شناسهٔ صدا.
+     *   - `voice`: شناسه صدا.
      *   - `format`: wav8k، wav16k، sln، ulaw یا alaw.
      */
     public function sayPost(array $params): mixed
@@ -48,11 +48,11 @@ final class Tts
     }
 
     /**
-     * صداها، قالب‌ها و تعرفهٔ TTS
+     * صداها، قالب‌ها و تعرفه TTS
      *
      * `GET /public/tts/info`
      *
-     * فهرست صداها و قالب‌های در دسترس، سقف‌ها و تعرفهٔ پایه؛ بدون کلید.
+     * فهرست صداها و قالب‌های در دسترس، سقف‌ها و تعرفه پایه؛ بدون کلید.
      */
     public function info(): mixed
     {

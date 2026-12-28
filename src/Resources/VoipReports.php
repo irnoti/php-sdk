@@ -13,7 +13,7 @@ final class VoipReports
     }
 
     /**
-     * خلاصهٔ تماس‌ها
+     * خلاصه تماس‌ها
      *
      * `GET /voip/reports/summary` · scope `sms.read`
      *
@@ -112,11 +112,11 @@ final class VoipReports
     }
 
     /**
-     * تعرفهٔ VoIP حساب من
+     * تعرفه VoIP حساب من
      *
      * `GET /voip/pricing` · scope `sms.read`
      *
-     * طرح، قیمت ماهانهٔ سرور و وضعیت پرداخت VoIP شما.
+     * طرح، قیمت ماهانه سرور و وضعیت پرداخت VoIP شما.
      */
     public function pricingMine(): mixed
     {

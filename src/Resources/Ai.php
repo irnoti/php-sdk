@@ -43,13 +43,13 @@ final class Ai
      *
      * درخواست چت سازگار با OpenAI، با پاسخ عادی یا جریانی (SSE).
      *
-     * @param array{model: string, messages: array<int,array{role:string,content:mixed}>, max_tokens?: int, temperature?: int|float, top_p?: int|float, stop?: string|string[], stream?: bool} $params
-     *   - `model`: کد مدل از `GET /ai/models` (حداکثر ۶۰ نویسه).
+     * @param array{model?: string, messages: array<int,array{role:string,content:mixed}>, max_tokens?: int, temperature?: int|float, top_p?: int|float, stop?: string|string[], stream?: bool} $params
+     *   - `model`: کد مدل از `GET /ai/models` (حداکثر ۶۰ نویسه). اگر نفرستید، مدل پیش‌فرض پلتفرم استفاده می‌شود و نام آن در `model` پاسخ می‌آید.
      *   - `messages`: پیام‌ها؛ `role` یکی از `system`، `user`، `assistant`.
      *   - `max_tokens`: سقف توکن خروجی (۱ تا ۲۰۰٬۰۰۰).
      *   - `temperature`: خلاقیت، ۰ تا ۲.
-     *   - `top_p`: نمونه‌گیری هستهٔ احتمال، بیشتر از ۰ و حداکثر ۱.
-     *   - `stop`: تا ۴ رشتهٔ توقف.
+     *   - `top_p`: نمونه‌گیری هسته احتمال، بیشتر از ۰ و حداکثر ۱.
+     *   - `stop`: تا ۴ رشته توقف.
      *   - `stream`: پاسخ جریانی SSE.
      */
     public function chat(array $params): mixed
@@ -66,7 +66,7 @@ final class Ai
      *
      * @param array{prompt: string, model?: string, n?: int, size?: string} $params
      *   - `prompt`: توضیح تصویر (حداکثر ۴۰۰۰ نویسه).
-     *   - `model`: کد مدل (فقط اگر گروه شما اجازهٔ انتخاب دارد).
+     *   - `model`: کد مدل (فقط اگر گروه شما اجازه انتخاب دارد).
      *   - `n`: تعداد تصویر (۱ تا ۴، پیش‌فرض ۱).
      *   - `size`: اندازه؛ پیش‌فرض `1024x1024`.
      */
@@ -132,12 +132,12 @@ final class Ai
      *
      * `POST /ai/decisions` · scope `ai.decide`
      *
-     * به چند پرسش دربارهٔ یک `state` با احتمال جواب می‌دهد؛ بدون متن تولیدی.
+     * به چند پرسش درباره یک `state` با احتمال جواب می‌دهد؛ بدون متن تولیدی.
      *
      * @param array{state: string|array<string,mixed>|array<int,mixed>, questions: array<string,mixed>, model?: string} $params
-     *   - `state`: موضوعی که دربارهٔ آن پرسیده می‌شود.
+     *   - `state`: موضوعی که درباره آن پرسیده می‌شود.
      *   - `questions`: شناسه (حروف انگلیسی/عدد، حداکثر ۴۰ نویسه) ← پرسش؛ هر پرسش: `type`، `instructions` و `criteria`.
-     *   - `model`: کد مدل (فقط اگر گروه شما اجازهٔ انتخاب دارد).
+     *   - `model`: کد مدل (فقط اگر گروه شما اجازه انتخاب دارد).
      */
     public function decisions(array $params): mixed
     {
@@ -154,8 +154,8 @@ final class Ai
      * @param array{query: string, documents: string[], top_n?: int, model?: string} $params
      *   - `query`: پرسش (حداکثر ۲۰۰۰ نویسه).
      *   - `documents`: اسناد (۱ تا ۱۰۰ مورد).
-     *   - `top_n`: فقط n نتیجهٔ برتر؛ پیش‌فرض همه.
-     *   - `model`: کد مدل (فقط اگر گروه شما اجازهٔ انتخاب دارد).
+     *   - `top_n`: فقط n نتیجه برتر؛ پیش‌فرض همه.
+     *   - `model`: کد مدل (فقط اگر گروه شما اجازه انتخاب دارد).
      */
     public function rerank(array $params): mixed
     {
@@ -172,7 +172,7 @@ final class Ai
      * @param array{prompt: string, durationSec?: int, model?: string} $params
      *   - `prompt`: توضیح صدا (حداکثر ۲۰۰۰ نویسه).
      *   - `durationSec`: طول تقریبی به ثانیه (۱ تا ۳۰۰، پیش‌فرض ۱۰).
-     *   - `model`: کد مدل (فقط اگر گروه شما اجازهٔ انتخاب دارد).
+     *   - `model`: کد مدل (فقط اگر گروه شما اجازه انتخاب دارد).
      */
     public function audio(array $params): mixed
     {

@@ -37,12 +37,12 @@ final class VoipCampaign
      *   - `script`: متن گفتار یا فایل صوتی؛ برای نظرسنجی گزینه‌ها (`options`: کلید ← برچسب).
      *   - `numbers`: شماره‌ها.
      *   - `contactGroupId`: گروه دفترچه. یکی از `numbers` یا `contactGroupId` الزامی است.
-     *   - `callerId`: شمارهٔ نمایشی.
-     *   - `window`: بازهٔ مجاز تماس (ساعت روز).
+     *   - `callerId`: شماره نمایشی.
+     *   - `window`: بازه مجاز تماس (ساعت روز).
      *   - `concurrency`: تماس هم‌زمان (پیش‌فرض ۳).
      *   - `cps`: تماس در ثانیه (پیش‌فرض ۱).
      *   - `maxAttempts`: تعداد تلاش (پیش‌فرض ۲).
-     *   - `retryDelayMin`: فاصلهٔ تلاش دوباره (دقیقه، پیش‌فرض ۳۰).
+     *   - `retryDelayMin`: فاصله تلاش دوباره (دقیقه، پیش‌فرض ۳۰).
      */
     public function create(array $params): mixed
     {
@@ -82,7 +82,7 @@ final class VoipCampaign
      *
      * `GET /voip/campaigns/{id}/results` · scope `sms.read`
      *
-     * خلاصهٔ نتایج و توزیع پاسخ‌های نظرسنجی.
+     * خلاصه نتایج و توزیع پاسخ‌های نظرسنجی.
      */
     public function results(string|int $id): mixed
     {
@@ -118,7 +118,7 @@ final class VoipCampaign
      *
      * `POST /voip/campaigns/{id}/cancel` · scope `sms.send`
      *
-     * کمپین را پایان می‌دهد و هزینهٔ باقی‌مانده را برمی‌گرداند.
+     * کمپین را پایان می‌دهد و هزینه باقی‌مانده را برمی‌گرداند.
      */
     public function cancel(string|int $id): mixed
     {
@@ -133,7 +133,7 @@ final class VoipCampaign
      * به مخاطب زنگ می‌زند تا کدی را تایپ یا گزینه‌ای را انتخاب کند.
      *
      * @param array{to: string, mode: string, prompt: array<string,mixed>, code?: string, options?: array<string,mixed>, transfers?: array<string,mixed>} $params
-     *   - `to`: شمارهٔ مخاطب.
+     *   - `to`: شماره مخاطب.
      *   - `mode`: `code` (کاربر کد را تایپ کند) یا `choice` (انتخاب با کلید).
      *   - `prompt`: پیام ابتدایی: متن گفتار یا فایل صوتی.
      *   - `code`: حالت `code`: ارقام (۳ تا ۸) که کاربر باید وارد کند.
@@ -158,7 +158,7 @@ final class VoipCampaign
     }
 
     /**
-     * نتیجهٔ تأیید تلفنی
+     * نتیجه تأیید تلفنی
      *
      * `GET /voice-confirm/{id}` · scope `sms.read`
      *
@@ -174,7 +174,7 @@ final class VoipCampaign
      *
      * `GET /voip/otp-voices` · scope `sms.read`
      *
-     * فهرست صداهای آمادهٔ OTP صوتی.
+     * فهرست صداهای آماده OTP صوتی.
      */
     public function otpVoices(): mixed
     {

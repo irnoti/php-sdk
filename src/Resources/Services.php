@@ -25,7 +25,7 @@ final class Services
     }
 
     /**
-     * تعرفهٔ سرویس‌ها
+     * تعرفه سرویس‌ها
      *
      * `GET /services/prices` · scope `sms.read`
      *
@@ -53,7 +53,7 @@ final class Services
      *
      * `GET /services/voicefile/files` · scope `sms.read`
      *
-     * فهرست پیام‌های صوتی آمادهٔ قابل پخش با `fileId` و عنوان.
+     * فهرست پیام‌های صوتی آماده قابل پخش با `fileId` و عنوان.
      */
     public function voicefiles(): mixed
     {

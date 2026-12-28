@@ -17,7 +17,7 @@ final class VoipFlow
      *
      * `GET /voip/flows` · scope `sms.read`
      *
-     * بوم ذخیره‌شدهٔ هر شماره و وضعیت انتشارش.
+     * بوم ذخیره‌شده هر شماره و وضعیت انتشارش.
      */
     public function list(): mixed
     {
@@ -37,7 +37,7 @@ final class VoipFlow
     }
 
     /**
-     * ذخیرهٔ پیش‌نویس بوم
+     * ذخیره پیش‌نویس بوم
      *
      * `PUT /voip/flows/{numberId}` · scope `sms.send`
      *
@@ -58,7 +58,7 @@ final class VoipFlow
      *
      * `DELETE /voip/flows/{numberId}` · scope `sms.send`
      *
-     * بوم و نسخهٔ منتشرشده را حذف می‌کند.
+     * بوم و نسخه منتشرشده را حذف می‌کند.
      */
     public function delete(string|int $numberId): mixed
     {
@@ -70,7 +70,7 @@ final class VoipFlow
      *
      * `POST /voip/flows/{numberId}/publish` · scope `sms.send`
      *
-     * نمودار را به مسیر زندهٔ شماره کامپایل می‌کند.
+     * نمودار را به مسیر زنده شماره کامپایل می‌کند.
      *
      * @param array{recordConsent?: bool} $params
      *   - `recordConsent`: تأیید اعلام ضبط.
@@ -115,7 +115,7 @@ final class VoipFlow
      *   - `graph`: نمودار آزمایشی؛ بدون آن، پیش‌نویس ذخیره‌شده.
      *   - `at`: زمان فرضی.
      *   - `keys`: کلیدهای فشرده‌شده به ترتیب.
-     *   - `unanswered`: شناسهٔ گره‌های بی‌پاسخ.
+     *   - `unanswered`: شناسه گره‌های بی‌پاسخ.
      */
     public function simulate(string|int $numberId, array $params = []): mixed
     {

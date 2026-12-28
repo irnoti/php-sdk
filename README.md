@@ -21,7 +21,7 @@ try {
     $irnoti->sms()->pattern(['code' => 'k3f9a2', 'to' => '09121234567', 'params' => ['code' => '4821']]); // approved OTP template
     $irnoti->email()->send(['from' => 'noreply@example.com', 'to' => 'ali@example.com', 'subject' => 'Hi', 'text' => 'Hello']);
     $irnoti->verify()->create(['to' => '09121234567']);                                               // OTP verification session
-    $irnoti->ai()->chat(['model' => 'gpt-fast', 'messages' => [['role' => 'user', 'content' => 'Hello']]]);
+    $irnoti->ai()->chat(['messages' => [['role' => 'user', 'content' => 'Hello']]]);
     $irnoti->push()->send('app_1', ['target' => ['all' => true], 'message' => ['title' => 'Sale', 'body' => '50% off']]);
 } catch (IrnotiApiException $e) {
     if ($e->isInsufficientBalance()) { /* top up */ } else { throw $e; }
