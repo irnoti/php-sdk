@@ -13,6 +13,12 @@ use Irnoti\Exceptions\IrnotiApiException;
  */
 final class Transport
 {
+    /** The only POST endpoints where the server deduplicates on Idempotency-Key. */
+    private const IDEMPOTENT_PATHS = '#/v1/(sms/(send|pattern|sos)|project-sms/(send|pattern)|email/send|botbuilder/bots/[^/]+/(send|otp)|number-banks/send|video/jobs)(\?.*)?$#';
+
+    /** A 429 asking for a longer wait than this (seconds) is returned to the caller instead. */
+    private const MAX_RETRY_AFTER = 10;
+
     private const API_PREFIX = '/v1';
 
     /** @var callable */
@@ -147,20 +153,28 @@ final class Transport
     private function dispatch(string $method, string $url, array $content, ?string $body, array $extra): mixed
     {
         $headers = $extra + $content + ['Authorization' => 'Bearer ' . $this->apiKey, 'Accept' => 'application/json'];
-        // Only calls safe to repeat are retried: GETs and calls carrying an Idempotency-Key.
-        $attempts = 1 + (($method === 'GET' || $method === 'HEAD' || isset($headers['Idempotency-Key'])) ? $this->retries : 0);
+        // A network error or 5xx leaves the outcome unknown: only calls safe to repeat are sent again.
+        $repeatable = $method === 'GET' || $method === 'HEAD'
+            || (isset($headers['Idempotency-Key']) && preg_match(self::IDEMPOTENT_PATHS, $url) === 1);
+        $attempts = 1 + $this->retries;
 
         for ($i = 0; $i < $attempts; $i++) {
             try {
                 $res = ($this->send)($method, $url, $headers, $body);
             } catch (\RuntimeException $e) {
-                if ($i === $attempts - 1) {
+                if (! $repeatable || $i === $attempts - 1) {
                     throw $e;
                 }
                 continue;
             }
             [$status, $rawBody] = $res;
-            if ($status >= 500 && $i < $attempts - 1) {
+            // A rate-limited request never ran, so any method may be sent again.
+            $after = (string) ($res[2]['retry-after'] ?? '');
+            if ($status === 429 && $i < $attempts - 1 && ctype_digit($after) && (int) $after <= self::MAX_RETRY_AFTER) {
+                sleep((int) $after);
+                continue;
+            }
+            if ($status >= 500 && $repeatable && $i < $attempts - 1) {
                 continue;
             }
             if ($status < 200 || $status >= 300) {
