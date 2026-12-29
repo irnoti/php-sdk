@@ -27,6 +27,35 @@ class ClientTest extends TestCase
         });
     }
 
+    public function test_a_short_429_is_waited_out_even_for_a_send_without_a_key(): void
+    {
+        $irnoti = $this->client([[429, '{}', ['retry-after' => '0']], [200, '{"batchId":"9"}', ['content-type' => 'application/json']]]);
+        $this->assertSame('9', $irnoti->sms()->send(['to' => '0912', 'text' => 'x'])['batchId']);
+        $this->assertCount(2, $this->calls);
+    }
+
+    public function test_a_429_asking_for_a_long_wait_is_returned_at_once(): void
+    {
+        $irnoti = $this->client([[429, '{}', ['retry-after' => '3600']]]);
+        try {
+            $irnoti->sms()->send(['to' => '0912', 'text' => 'x']);
+            $this->fail('expected a 429');
+        } catch (IrnotiApiException) {
+            $this->assertCount(1, $this->calls);
+        }
+    }
+
+    public function test_a_key_does_not_make_an_endpoint_that_ignores_it_retryable(): void
+    {
+        $irnoti = $this->client([[503, '{}', []]]);
+        try {
+            $irnoti->request('POST', '/phonebook/groups', [], null, ['Idempotency-Key' => 'k1']);
+            $this->fail('expected a 503');
+        } catch (IrnotiApiException) {
+            $this->assertCount(1, $this->calls);
+        }
+    }
+
     public function test_send_builds_the_request(): void
     {
         $irnoti = $this->client([[200, '{"batchId":"1","count":1,"totalPrice":"1960","replayed":false}']]);
