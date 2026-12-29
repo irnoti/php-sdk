@@ -9,7 +9,7 @@ use Irnoti\Http\Transport;
 /**
  * Entry point: `(new \Irnoti\Client('irn_live_…'))->sms()->send(['to' => '0912…', 'text' => 'hi'])`.
  *
- * Optional: `$baseUrl`, `$timeout` (seconds), `$retries` (extra attempts for GETs and calls with an `idempotencyKey`) and a
+ * Optional: `$baseUrl`, `$timeout` (seconds), `$retries` (extra attempts, default 1; see docs/RELIABILITY.md for what is retried) and a
  * `$transport` callable `fn (string $method, string $url, array $headers, ?string $body): array{0:int,1:string,2?:array}`
  * to replace curl (tests, Guzzle, PSR-18 adapters).
  */
